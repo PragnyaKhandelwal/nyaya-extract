@@ -1,0 +1,117 @@
+{
+ "doc_id": "d29",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "writ_petition_criminal",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "W.P.(CRL) 3783/2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "W.P.(CRL) 3783/2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "Mr. Paul John Edison, Advocates",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Mr. Paul John Edison, Advocates"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "UNION OF INDIA AND ORS",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "UNION OF INDIA AND ORS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-15",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "15.12.2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Sachin Datta Sachin"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 2,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 15,
+    "quote": "subject matter of the trial/s which have to be conducted. 27. The petition is disposed of in the above terms. Pending applicat"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 15,
+  "text_layer_pages": 15,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 25615
+ },
+ "pages": []
+}

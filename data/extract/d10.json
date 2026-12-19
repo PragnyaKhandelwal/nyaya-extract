@@ -1,0 +1,558 @@
+{
+ "doc_id": "d10",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "criminal_appeal",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "Criminal Appeal 3528-3534/2025",
+   "confidence": 1.0,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "PPELLATE JURISDICTION CRIMINAL APPEAL NOS. 3528 - 3534 OF 2025 (Arisi"
+   },
+   "alternatives": [
+    {
+     "value": "SLP 516-522/2025",
+     "page": 1,
+     "note": "title block"
+    },
+    {
+     "value": "Criminal Appeal 861/2022",
+     "page": 28,
+     "note": "body"
+    },
+    {
+     "value": "Criminal Appeal 1175/2018",
+     "page": 43,
+     "note": "body"
+    },
+    {
+     "value": "Criminal Appeal 70/2022",
+     "page": 44,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "STATE OF KARNATAKA",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLANT"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "SRI DARSHAN ETC",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "RESPONDENTS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2025-08-14",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 64,
+    "quote": "NEW DELHI AUGUST 14, 2025"
+   },
+   "alternatives": [
+    {
+     "value": "2024-12-13",
+     "page": 1,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "J.B. Pardiwala"
+   ],
+   "confidence": 0.88,
+   "method": "signature brackets",
+   "evidence": {
+    "page": 63,
+    "quote": "signature block: J.B. Pardiwala"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 64,
+    "quote": "In view of the foregoing, all these appeals are allowed"
+   },
+   "alternatives": [
+    {
+     "value": "quashed",
+     "page": 47,
+     "note": "weaker candidate sentence"
+    },
+    {
+     "value": "disposed",
+     "page": 50,
+     "note": "weaker candidate sentence"
+    },
+    {
+     "value": "disposed",
+     "page": 64,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 979",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 979"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 66,
+  "text_layer_pages": 66,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 107138
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 1025,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1083,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 971,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 1470,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1552,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1563,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1213,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 1339,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 1353,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 1439,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 1611,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 1568,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 1496,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 1590,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 1307,
+   "ocr_conf": null
+  },
+  {
+   "num": 16,
+   "source": "text_layer",
+   "chars": 1452,
+   "ocr_conf": null
+  },
+  {
+   "num": 17,
+   "source": "text_layer",
+   "chars": 1361,
+   "ocr_conf": null
+  },
+  {
+   "num": 18,
+   "source": "text_layer",
+   "chars": 1472,
+   "ocr_conf": null
+  },
+  {
+   "num": 19,
+   "source": "text_layer",
+   "chars": 1374,
+   "ocr_conf": null
+  },
+  {
+   "num": 20,
+   "source": "text_layer",
+   "chars": 1362,
+   "ocr_conf": null
+  },
+  {
+   "num": 21,
+   "source": "text_layer",
+   "chars": 1358,
+   "ocr_conf": null
+  },
+  {
+   "num": 22,
+   "source": "text_layer",
+   "chars": 1445,
+   "ocr_conf": null
+  },
+  {
+   "num": 23,
+   "source": "text_layer",
+   "chars": 1273,
+   "ocr_conf": null
+  },
+  {
+   "num": 24,
+   "source": "text_layer",
+   "chars": 1539,
+   "ocr_conf": null
+  },
+  {
+   "num": 25,
+   "source": "text_layer",
+   "chars": 2148,
+   "ocr_conf": null
+  },
+  {
+   "num": 26,
+   "source": "text_layer",
+   "chars": 1116,
+   "ocr_conf": null
+  },
+  {
+   "num": 27,
+   "source": "text_layer",
+   "chars": 1296,
+   "ocr_conf": null
+  },
+  {
+   "num": 28,
+   "source": "text_layer",
+   "chars": 1479,
+   "ocr_conf": null
+  },
+  {
+   "num": 29,
+   "source": "text_layer",
+   "chars": 2361,
+   "ocr_conf": null
+  },
+  {
+   "num": 30,
+   "source": "text_layer",
+   "chars": 2931,
+   "ocr_conf": null
+  },
+  {
+   "num": 31,
+   "source": "text_layer",
+   "chars": 2930,
+   "ocr_conf": null
+  },
+  {
+   "num": 32,
+   "source": "text_layer",
+   "chars": 2947,
+   "ocr_conf": null
+  },
+  {
+   "num": 33,
+   "source": "text_layer",
+   "chars": 3153,
+   "ocr_conf": null
+  },
+  {
+   "num": 34,
+   "source": "text_layer",
+   "chars": 2520,
+   "ocr_conf": null
+  },
+  {
+   "num": 35,
+   "source": "text_layer",
+   "chars": 2991,
+   "ocr_conf": null
+  },
+  {
+   "num": 36,
+   "source": "text_layer",
+   "chars": 1754,
+   "ocr_conf": null
+  },
+  {
+   "num": 37,
+   "source": "text_layer",
+   "chars": 1284,
+   "ocr_conf": null
+  },
+  {
+   "num": 38,
+   "source": "text_layer",
+   "chars": 1392,
+   "ocr_conf": null
+  },
+  {
+   "num": 39,
+   "source": "text_layer",
+   "chars": 1425,
+   "ocr_conf": null
+  },
+  {
+   "num": 40,
+   "source": "text_layer",
+   "chars": 1496,
+   "ocr_conf": null
+  },
+  {
+   "num": 41,
+   "source": "text_layer",
+   "chars": 1527,
+   "ocr_conf": null
+  },
+  {
+   "num": 42,
+   "source": "text_layer",
+   "chars": 2586,
+   "ocr_conf": null
+  },
+  {
+   "num": 43,
+   "source": "text_layer",
+   "chars": 2011,
+   "ocr_conf": null
+  },
+  {
+   "num": 44,
+   "source": "text_layer",
+   "chars": 2330,
+   "ocr_conf": null
+  },
+  {
+   "num": 45,
+   "source": "text_layer",
+   "chars": 1562,
+   "ocr_conf": null
+  },
+  {
+   "num": 46,
+   "source": "text_layer",
+   "chars": 1571,
+   "ocr_conf": null
+  },
+  {
+   "num": 47,
+   "source": "text_layer",
+   "chars": 2263,
+   "ocr_conf": null
+  },
+  {
+   "num": 48,
+   "source": "text_layer",
+   "chars": 1355,
+   "ocr_conf": null
+  },
+  {
+   "num": 49,
+   "source": "text_layer",
+   "chars": 2207,
+   "ocr_conf": null
+  },
+  {
+   "num": 50,
+   "source": "text_layer",
+   "chars": 2474,
+   "ocr_conf": null
+  },
+  {
+   "num": 51,
+   "source": "text_layer",
+   "chars": 1831,
+   "ocr_conf": null
+  },
+  {
+   "num": 52,
+   "source": "text_layer",
+   "chars": 1143,
+   "ocr_conf": null
+  },
+  {
+   "num": 53,
+   "source": "text_layer",
+   "chars": 1576,
+   "ocr_conf": null
+  },
+  {
+   "num": 54,
+   "source": "text_layer",
+   "chars": 1061,
+   "ocr_conf": null
+  },
+  {
+   "num": 55,
+   "source": "text_layer",
+   "chars": 1128,
+   "ocr_conf": null
+  },
+  {
+   "num": 56,
+   "source": "text_layer",
+   "chars": 1413,
+   "ocr_conf": null
+  },
+  {
+   "num": 57,
+   "source": "text_layer",
+   "chars": 1330,
+   "ocr_conf": null
+  },
+  {
+   "num": 58,
+   "source": "text_layer",
+   "chars": 1366,
+   "ocr_conf": null
+  },
+  {
+   "num": 59,
+   "source": "text_layer",
+   "chars": 1577,
+   "ocr_conf": null
+  },
+  {
+   "num": 60,
+   "source": "text_layer",
+   "chars": 1352,
+   "ocr_conf": null
+  },
+  {
+   "num": 61,
+   "source": "text_layer",
+   "chars": 1531,
+   "ocr_conf": null
+  },
+  {
+   "num": 62,
+   "source": "text_layer",
+   "chars": 1408,
+   "ocr_conf": null
+  },
+  {
+   "num": 63,
+   "source": "text_layer",
+   "chars": 1465,
+   "ocr_conf": null
+  },
+  {
+   "num": 64,
+   "source": "text_layer",
+   "chars": 972,
+   "ocr_conf": null
+  },
+  {
+   "num": 65,
+   "source": "text_layer",
+   "chars": 1197,
+   "ocr_conf": null
+  },
+  {
+   "num": 66,
+   "source": "text_layer",
+   "chars": 463,
+   "ocr_conf": null
+  }
+ ]
+}

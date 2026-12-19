@@ -1,0 +1,117 @@
+{
+ "doc_id": "d30",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "civil_misc_main",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "CM(M) 2236/2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "CM(M) 2236/2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "Advocates",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Advocates"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "SARABJIT KAUR",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "SARABJIT KAUR"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-11-04",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "04.11.2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Ajay Digpaul"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE AJAY DIGPAUL"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 15,
+    "quote": "Section 151 CPC and accordingly, prayer (i) of the said application, is hereby allowed. Considering that the suit is pending"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 16,
+  "text_layer_pages": 16,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 33294
+ },
+ "pages": []
+}

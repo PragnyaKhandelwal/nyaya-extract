@@ -1,0 +1,128 @@
+{
+ "doc_id": "d13",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.89,
+  "method": "court heading phrase (OCR page, mean word conf 81.2)",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "arbitration_petition",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.89,
+   "method": "court heading phrase (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "ARB.P. 2136/2025",
+   "confidence": 0.92,
+   "method": "case-number pattern in title block (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": "R No. DLHC011056822025 + ARB.P. 2136/2025 KOTAK M"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no party found (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "PREMCHAND SHARMA",
+   "confidence": 0.82,
+   "method": "role marker on page 1 (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": "PREMCHAND SHARMA .... Respondent"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-01",
+   "confidence": 0.75,
+   "method": "signature date (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": "DECEMBER 1, 2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Om Prakash Shukla"
+   ],
+   "confidence": 0.82,
+   "method": "CORAM block (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.32,
+   "method": "operative verb found in body only (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": "with liberty to file it again, as and when situation arises, BR \u20ac : Px 4 nS ree A Leave and liberty, as aforesaid, is granted. 3, The petition is, accordingly, dismissed as withdrawn. OM PRAKASH SHUKL\u2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2026:DHC:10697",
+   "confidence": 0.82,
+   "method": "neutral citation on page 1 (OCR page, mean word conf 81.2)",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 :DHC :10697"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "petitioner: empty",
+  "1 page(s) had no text layer and were OCR'd"
+ ],
+ "document": {
+  "pages": 1,
+  "text_layer_pages": 0,
+  "ocr_pages": 1,
+  "empty_pages": 0,
+  "mean_ocr_conf": 81.2,
+  "chars": 699
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "ocr",
+   "chars": 699,
+   "ocr_conf": 81.2
+  }
+ ]
+}

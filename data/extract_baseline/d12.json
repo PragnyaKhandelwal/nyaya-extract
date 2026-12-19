@@ -1,0 +1,117 @@
+{
+ "doc_id": "d12",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "criminal_appeal",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "Criminal Appeal 3189-90/2023",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "SC 657 Page 1 of 49 Crl. A. Nos. 3189-90 of 2023"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "RENUKA PRASAD APPELLANT(S)",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "RENUKA PRASAD APPELLANT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE REPRESENTED BY ASSISTANT",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE REPRESENTED BY ASSISTANT"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2011-04-28",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 2,
+    "quote": "28.04.2011"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "J U D G E M E N T K. Vinod Chandran"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "J U D G E M E N T K. VINOD CHANDRAN, J"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 32,
+    "quote": "one link in the chain of proof, and the other links must be forged in manner allowed by law.\u201d (Paragraph 10) 31. Nares"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 657",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 657"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 49,
+  "text_layer_pages": 49,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 63741
+ },
+ "pages": []
+}

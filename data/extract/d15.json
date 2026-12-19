@@ -1,0 +1,127 @@
+{
+ "doc_id": "d15",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "commercial_execution",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "OMP(ENF)(COMM) 201/2022",
+   "confidence": 1.0,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "o. DLHC010387142022 + OMP (ENF.) (COMM.) 201/2022 DIC"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "DIC-NCC(JV)",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Decree Holder"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "NATIONAL HIGHWAYS AUTHORITY OF INDIA",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Judgement Debtor"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-02",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 1,
+    "quote": "DECEMBER 2, 2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Om Prakash Shukla"
+   ],
+   "confidence": 0.9,
+   "method": "CORAM block",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 1,
+    "quote": "The petition is, accordingly, dismissed as withdrawn"
+   },
+   "alternatives": [],
+   "note": "dismissed as withdrawn"
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "outcome: dismissed as withdrawn"
+ ],
+ "document": {
+  "pages": 1,
+  "text_layer_pages": 1,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 953
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 953,
+   "ocr_conf": null
+  }
+ ]
+}

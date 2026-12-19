@@ -1,0 +1,131 @@
+{
+ "doc_id": "d17",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "commercial_original_petition",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "OMP(I)(COMM) 433/2026",
+   "confidence": 1.0,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "o. DLHC010451802026 + O.M.P.(I) (COMM.) 433/2026 AXIS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "AXIS FINANCE LIMITED",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "DANKUNI MEDICAL EDUCATIONAL TRUST",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Respondents"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-01",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 2,
+    "quote": "DECEMBER 1, 2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Om Prakash Shukla"
+   ],
+   "confidence": 0.9,
+   "method": "CORAM block",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 2,
+    "quote": "The petition stands disposed of in the aforesaid terms"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 2,
+  "text_layer_pages": 2,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 2750
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 1459,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1291,
+   "ocr_conf": null
+  }
+ ]
+}

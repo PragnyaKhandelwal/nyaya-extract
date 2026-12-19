@@ -1,0 +1,152 @@
+{
+ "doc_id": "d18",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.92,
+  "method": "court heading phrase (OCR page, mean word conf 87.6)",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "writ_petition_criminal",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.92,
+   "method": "court heading phrase (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "W.P.(CRL) 3864/2026",
+   "confidence": 0.83,
+   "method": "case-number pattern in title block (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": "R No. DLHC010600152026 + W.P.(CRL) 3864/2026, CRL.M"
+   },
+   "alternatives": [
+    {
+     "value": "M.A. 39075/2026",
+     "page": 1,
+     "note": "title block"
+    }
+   ],
+   "note": "two candidates scored within 0.12: W.P.(CRL) 3864/2026 vs M.A. 39075/2026"
+  },
+  "petitioner": {
+   "value": "Petitioner (through V/c)",
+   "confidence": 0.59,
+   "method": "position relative to VERSUS (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner (through V/c)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "STATE (GOVT. OF NCT OF DELHI)",
+   "confidence": 0.59,
+   "method": "position relative to VERSUS (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": "STATE (GOVT. OF NCT OF DELHI) & ORS. .....Respondent"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-15",
+   "confidence": 0.9,
+   "method": "decision date (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": "Date of Decision : 15.12.2026"
+   },
+   "alternatives": [
+    {
+     "value": "2026-09-05",
+     "page": 1,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.85,
+   "method": "CORAM block (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.88,
+   "method": "operative paragraph (OCR page, mean word conf 82.9)",
+   "evidence": {
+    "page": 3,
+    "quote": "The petition, along with the pending application, is disposed of in the above terms"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header (OCR page, mean word conf 87.6)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "case_number: two candidates scored within 0.12: W.P.(CRL) 3864/2026 vs M.A. 39075/2026",
+  "3 page(s) had no text layer and were OCR'd"
+ ],
+ "document": {
+  "pages": 3,
+  "text_layer_pages": 0,
+  "ocr_pages": 3,
+  "empty_pages": 0,
+  "mean_ocr_conf": 87.5,
+  "chars": 3903
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "ocr",
+   "chars": 1418,
+   "ocr_conf": 87.6
+  },
+  {
+   "num": 2,
+   "source": "ocr",
+   "chars": 1850,
+   "ocr_conf": 92.1
+  },
+  {
+   "num": 3,
+   "source": "ocr",
+   "chars": 635,
+   "ocr_conf": 82.9
+  }
+ ]
+}

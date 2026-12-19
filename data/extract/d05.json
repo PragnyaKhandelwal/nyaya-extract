@@ -1,0 +1,303 @@
+{
+ "doc_id": "d05",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 12895/2026",
+   "confidence": 0.71,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "l Appeal No(s). /2026 @ SLP (C) No(s).12895/2026 UTTAR P"
+   },
+   "alternatives": [
+    {
+     "value": "IA 172288/2026",
+     "page": 24,
+     "note": "body"
+    },
+    {
+     "value": "IA 107477/2026",
+     "page": 24,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "UTTAR PRADESH SUBORDINATE SERVICE SELECTION COMMISSION",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026..Appellant"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "ASHOK YADAV",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Respondent(s)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-09-09",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 23,
+    "quote": "New Delhi; September 09, 2026"
+   },
+   "alternatives": [
+    {
+     "value": "2021-01-20",
+     "page": 1,
+     "note": "date of a judgment/order referred to in the body"
+    },
+    {
+     "value": "2026-03-20",
+     "page": 24,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Manoj Misra",
+    "Vijay Bishnoi"
+   ],
+   "confidence": 0.9,
+   "method": "CORAM block",
+   "evidence": {
+    "page": 24,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 22,
+    "quote": "Consequently, the appeal is allowed"
+   },
+   "alternatives": [
+    {
+     "value": "disposed",
+     "page": 23,
+     "note": "weaker candidate sentence"
+    },
+    {
+     "value": "disposed",
+     "page": 25,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2026 INSC 991",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 INSC 991"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 25,
+  "text_layer_pages": 25,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 25223
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 837,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1007,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 1120,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 960,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1013,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1166,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1036,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 995,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 1001,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 1076,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 898,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 1003,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 1207,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 1283,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 1052,
+   "ocr_conf": null
+  },
+  {
+   "num": 16,
+   "source": "text_layer",
+   "chars": 1011,
+   "ocr_conf": null
+  },
+  {
+   "num": 17,
+   "source": "text_layer",
+   "chars": 969,
+   "ocr_conf": null
+  },
+  {
+   "num": 18,
+   "source": "text_layer",
+   "chars": 1029,
+   "ocr_conf": null
+  },
+  {
+   "num": 19,
+   "source": "text_layer",
+   "chars": 976,
+   "ocr_conf": null
+  },
+  {
+   "num": 20,
+   "source": "text_layer",
+   "chars": 1016,
+   "ocr_conf": null
+  },
+  {
+   "num": 21,
+   "source": "text_layer",
+   "chars": 938,
+   "ocr_conf": null
+  },
+  {
+   "num": 22,
+   "source": "text_layer",
+   "chars": 990,
+   "ocr_conf": null
+  },
+  {
+   "num": 23,
+   "source": "text_layer",
+   "chars": 281,
+   "ocr_conf": null
+  },
+  {
+   "num": 24,
+   "source": "text_layer",
+   "chars": 1634,
+   "ocr_conf": null
+  },
+  {
+   "num": 25,
+   "source": "text_layer",
+   "chars": 725,
+   "ocr_conf": null
+  }
+ ]
+}

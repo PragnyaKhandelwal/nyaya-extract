@@ -1,0 +1,117 @@
+{
+ "doc_id": "d28",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "bail_application",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "Bail Application 3198/2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "BAIL APPLN. 3198/2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "Advs",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Advs"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "STATE",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "STATE"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-07",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "07.12.2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Sachin Datta Sachin"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "n (\u2018Bail Matters 494/2026\u2019) before the learned Special Judge, which came to be dismissed as withdrawn on 16.04.2026. On 01.08.2"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2024:DHC:5007",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 3,
+    "quote": "2024:DHC:5007"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 15,
+  "text_layer_pages": 15,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 28720
+ },
+ "pages": []
+}

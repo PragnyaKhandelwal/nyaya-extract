@@ -1,0 +1,235 @@
+{
+ "doc_id": "d07",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.93,
+  "method": "court heading phrase (OCR page, mean word conf 91.1)",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.93,
+   "method": "court heading phrase (OCR page, mean word conf 91.1)",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 11287/2025",
+   "confidence": 0.68,
+   "method": "case-number pattern in title block (OCR page, mean word conf 91.1)",
+   "evidence": {
+    "page": 1,
+    "quote": "O. (2025 (Arising out of SLP (CRL.) No. 11287/2025) K.P. K"
+   },
+   "alternatives": [
+    {
+     "value": "Criminal Appeal 860/2013",
+     "page": 4,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "K.P. Kirankumar (@ Kiran",
+   "confidence": 0.86,
+   "method": "role marker on page 1 (OCR page, mean word conf 91.1)",
+   "evidence": {
+    "page": 1,
+    "quote": "K.P. Kirankumar (@ Kiran .... Appellant(s)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "mie State by Peenya Police",
+   "confidence": 0.86,
+   "method": "role marker on page 1 (OCR page, mean word conf 91.1)",
+   "evidence": {
+    "page": 1,
+    "quote": "State by Peenya Police ....Respondent(s)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2025-12-19",
+   "confidence": 0.76,
+   "method": "signature date (OCR page, mean word conf 83.2)",
+   "evidence": {
+    "page": 15,
+    "quote": "NEW DELHI, DECEMBER 19, 2025"
+   },
+   "alternatives": [
+    {
+     "value": "2013-07-25",
+     "page": 4,
+     "note": "date of a judgment/order referred to in the body"
+    },
+    {
+     "value": "2025-02-05",
+     "page": 5,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Manoj Misra",
+    "Joymalya Bagchi"
+   ],
+   "confidence": 0.86,
+   "method": "signature brackets (OCR page, mean word conf 95.0)",
+   "evidence": {
+    "page": 12,
+    "quote": "signature block: Manoj Misra, Joymalya Bagchi"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.88,
+   "method": "operative paragraph (OCR page, mean word conf 83.2)",
+   "evidence": {
+    "page": 15,
+    "quote": "Therefore, we uphold the conviction and sentence awarded by the High Court and dismiss the appeal"
+   },
+   "alternatives": [
+    {
+     "value": "disposed",
+     "page": 15,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 1473",
+   "confidence": 0.91,
+   "method": "neutral citation on page 1 (OCR page, mean word conf 91.1)",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 1473"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "15 page(s) had no text layer and were OCR'd"
+ ],
+ "document": {
+  "pages": 15,
+  "text_layer_pages": 0,
+  "ocr_pages": 15,
+  "empty_pages": 0,
+  "mean_ocr_conf": 93.1,
+  "chars": 21834
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "ocr",
+   "chars": 1114,
+   "ocr_conf": 91.1
+  },
+  {
+   "num": 2,
+   "source": "ocr",
+   "chars": 1239,
+   "ocr_conf": 93.9
+  },
+  {
+   "num": 3,
+   "source": "ocr",
+   "chars": 1409,
+   "ocr_conf": 90.5
+  },
+  {
+   "num": 4,
+   "source": "ocr",
+   "chars": 1425,
+   "ocr_conf": 93.9
+  },
+  {
+   "num": 5,
+   "source": "ocr",
+   "chars": 1285,
+   "ocr_conf": 95.1
+  },
+  {
+   "num": 6,
+   "source": "ocr",
+   "chars": 1289,
+   "ocr_conf": 95.3
+  },
+  {
+   "num": 7,
+   "source": "ocr",
+   "chars": 1340,
+   "ocr_conf": 94.7
+  },
+  {
+   "num": 8,
+   "source": "ocr",
+   "chars": 1930,
+   "ocr_conf": 94.7
+  },
+  {
+   "num": 9,
+   "source": "ocr",
+   "chars": 1603,
+   "ocr_conf": 91.0
+  },
+  {
+   "num": 10,
+   "source": "ocr",
+   "chars": 1482,
+   "ocr_conf": 95.0
+  },
+  {
+   "num": 11,
+   "source": "ocr",
+   "chars": 1615,
+   "ocr_conf": 94.4
+  },
+  {
+   "num": 12,
+   "source": "ocr",
+   "chars": 2421,
+   "ocr_conf": 95.0
+  },
+  {
+   "num": 13,
+   "source": "ocr",
+   "chars": 1741,
+   "ocr_conf": 93.6
+  },
+  {
+   "num": 14,
+   "source": "ocr",
+   "chars": 1669,
+   "ocr_conf": 95.2
+  },
+  {
+   "num": 15,
+   "source": "ocr",
+   "chars": 272,
+   "ocr_conf": 83.2
+  }
+ ]
+}

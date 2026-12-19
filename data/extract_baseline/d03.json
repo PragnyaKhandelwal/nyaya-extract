@@ -1,0 +1,115 @@
+{
+ "doc_id": "d03",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "misc_application",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "M.A. 2553-2554/2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLATE JURISDICTION M.A. NOS. 2553-2554 OF 2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "JUST RIGHTS FOR CHILDREN ALLIANCE & ANR. \u2026APPLICANTS",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "JUST RIGHTS FOR CHILDREN ALLIANCE & ANR. \u2026APPLICANTS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "S. HARISH & ORS. \u2026RESPONDENTS",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "S. HARISH & ORS. \u2026RESPONDENTS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-08-14",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 4,
+    "quote": "14.08.2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [],
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 51,
+    "quote": "eld the same as not falling foul of the intermediary\u2019s \u201cstandards\u201d, and thus, allowed it to continue in circulation. The rele"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2026 INSC 1149",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 INSC 1149"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 137,
+  "text_layer_pages": 137,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 184211
+ },
+ "pages": []
+}

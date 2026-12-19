@@ -1,0 +1,5663 @@
+{
+ "summary": {
+  "documents": 30,
+  "fields_per_document": 8,
+  "field_instances": 240,
+  "correct": 146,
+  "near": 11,
+  "silent_wrong": 75,
+  "loud_missing": 8,
+  "high_confidence_wrong": 75,
+  "docs_with_silent_failure": 29,
+  "docs_clean": 1,
+  "accuracy": 0.608,
+  "silent_share_of_errors": 0.904
+ },
+ "per_field": {
+  "court": {
+   "correct": 30,
+   "near": 0,
+   "silent_wrong": 0,
+   "loud_missing": 0,
+   "accuracy": 1.0,
+   "silent_rate": 0.0,
+   "loud_rate": 0.0
+  },
+  "case_number": {
+   "correct": 28,
+   "near": 0,
+   "silent_wrong": 2,
+   "loud_missing": 0,
+   "accuracy": 0.933,
+   "silent_rate": 0.067,
+   "loud_rate": 0.0
+  },
+  "petitioner": {
+   "correct": 0,
+   "near": 2,
+   "silent_wrong": 28,
+   "loud_missing": 0,
+   "accuracy": 0.0,
+   "silent_rate": 0.933,
+   "loud_rate": 0.0
+  },
+  "respondent": {
+   "correct": 18,
+   "near": 4,
+   "silent_wrong": 7,
+   "loud_missing": 1,
+   "accuracy": 0.6,
+   "silent_rate": 0.233,
+   "loud_rate": 0.033
+  },
+  "judgment_date": {
+   "correct": 16,
+   "near": 0,
+   "silent_wrong": 12,
+   "loud_missing": 2,
+   "accuracy": 0.533,
+   "silent_rate": 0.4,
+   "loud_rate": 0.067
+  },
+  "bench": {
+   "correct": 7,
+   "near": 5,
+   "silent_wrong": 13,
+   "loud_missing": 5,
+   "accuracy": 0.233,
+   "silent_rate": 0.433,
+   "loud_rate": 0.167
+  },
+  "outcome": {
+   "correct": 20,
+   "near": 0,
+   "silent_wrong": 10,
+   "loud_missing": 0,
+   "accuracy": 0.667,
+   "silent_rate": 0.333,
+   "loud_rate": 0.0
+  },
+  "citation": {
+   "correct": 27,
+   "near": 0,
+   "silent_wrong": 3,
+   "loud_missing": 0,
+   "accuracy": 0.9,
+   "silent_rate": 0.1,
+   "loud_rate": 0.0
+  }
+ },
+ "calibration": [
+  {
+   "bucket": "0.8-1.0",
+   "n": 217,
+   "accuracy": 0.654
+  }
+ ],
+ "failures": [
+  {
+   "doc_id": "d01",
+   "field": "case_number",
+   "returned": "SLP 21292/2026",
+   "truth": "Civil Appeal No. 13542 of 2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "1145 Civil Appeal @ SLP (C) No. 21292 of 2026"
+   },
+   "impact": "a clerk searching by this number opens the wrong case file",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d01",
+   "field": "petitioner",
+   "returned": "\u2026APPELLANT",
+   "truth": "Sunil Kumar (totally disable, rep. by wife)",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026APPELLANT"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d01",
+   "field": "respondent",
+   "returned": "IFFCO TOKIO GENERAL",
+   "truth": "IFFCO Tokio General Insurance Company Ltd.",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "IFFCO TOKIO GENERAL"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d01",
+   "field": "judgment_date",
+   "returned": "2026-09-17",
+   "truth": "2026-10-15",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "17.09.2026"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d02",
+   "field": "petitioner",
+   "returned": "\u2026APPELLANT(S)",
+   "truth": "Waris",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026APPELLANT(S)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d02",
+   "field": "respondent",
+   "returned": "THE STATE OF",
+   "truth": "The State of Madhya Pradesh",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE OF"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d02",
+   "field": "judgment_date",
+   "returned": "2019-11-18",
+   "truth": "2026-09-24",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 3,
+    "quote": "18.11.2019"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d02",
+   "field": "outcome",
+   "returned": "allowed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 62,
+    "quote": "ced, but the conduct of one who resisted to the extent that her circumstances allowed. She intervened to protect the child a"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d03",
+   "field": "respondent",
+   "returned": "S. HARISH & ORS. \u2026RESPONDENTS",
+   "truth": "S. Harish & Ors.",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "S. HARISH & ORS. \u2026RESPONDENTS"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d03",
+   "field": "judgment_date",
+   "returned": "2026-08-14",
+   "truth": "2026-10-15",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 4,
+    "quote": "14.08.2026"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d03",
+   "field": "outcome",
+   "returned": "allowed",
+   "truth": "other",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 51,
+    "quote": "eld the same as not falling foul of the intermediary\u2019s \u201cstandards\u201d, and thus, allowed it to continue in circulation. The rele"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d05",
+   "field": "petitioner",
+   "returned": "\u2026..Appellant",
+   "truth": "Uttar Pradesh Subordinate Service Selection Commission",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026..Appellant"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d05",
+   "field": "judgment_date",
+   "returned": "2026-03-20",
+   "truth": "2026-09-09",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "20.03.2026"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d05",
+   "field": "bench",
+   "returned": [
+    "Manoj Misra Hon"
+   ],
+   "truth": [
+    "Manoj Misra",
+    "Vijay Bishnoi"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 24,
+    "quote": "JUSTICE MANOJ MISRA HON"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d06",
+   "field": "petitioner",
+   "returned": "\u2026.APPELLANT(S)",
+   "truth": "Govind Mandavi",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.APPELLANT(S)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d06",
+   "field": "judgment_date",
+   "returned": "2021-04-17",
+   "truth": "2025-12-08",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 4,
+    "quote": "17/04/2021"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d07",
+   "field": "petitioner",
+   "returned": "\u2026.Appellant(s)",
+   "truth": "K.P. Kirankumar @ Kiran",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.Appellant(s)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d07",
+   "field": "judgment_date",
+   "returned": "2010-11-22",
+   "truth": "2025-12-19",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "22.11.2010"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d08",
+   "field": "petitioner",
+   "returned": "APPELLANT",
+   "truth": "Govind",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLANT"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d08",
+   "field": "judgment_date",
+   "returned": "2016-06-12",
+   "truth": "2025-11-14",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 2,
+    "quote": "12.06.2016"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d09",
+   "field": "petitioner",
+   "returned": "\u2026.APPELLANT(S)",
+   "truth": "T. Manjunath",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.APPELLANT(S)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d09",
+   "field": "judgment_date",
+   "returned": "2012-06-13",
+   "truth": "2025-11-10",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 19,
+    "quote": "13/06/2012"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d09",
+   "field": "outcome",
+   "returned": "allowed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "sions Court & Special Court, Bengaluru4. By the impugned order, the High Court allowed the revision petition filed by the Sta"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d10",
+   "field": "petitioner",
+   "returned": "APPELLANT",
+   "truth": "State of Karnataka",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLANT"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d10",
+   "field": "judgment_date",
+   "returned": "2024-12-13",
+   "truth": "2025-08-14",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "13.12.2024"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d10",
+   "field": "bench",
+   "returned": [
+    "J U D G M E N T R. Mahadevan"
+   ],
+   "truth": [
+    "J.B. Pardiwala"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "J U D G M E N T R. MAHADEVAN, J"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d11",
+   "field": "petitioner",
+   "returned": "NADEEM AHAMED \u2026.APPELLANT(S)",
+   "truth": "Nadeem Ahamed",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "NADEEM AHAMED \u2026.APPELLANT(S)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d11",
+   "field": "respondent",
+   "returned": "THE STATE OF",
+   "truth": "The State of West Bengal",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE OF"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d12",
+   "field": "case_number",
+   "returned": "Criminal Appeal 3189-90/2023",
+   "truth": "Criminal Appeal Nos. 3189-3190 of 2023",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "SC 657 Page 1 of 49 Crl. A. Nos. 3189-90 of 2023"
+   },
+   "impact": "a clerk searching by this number opens the wrong case file",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d12",
+   "field": "petitioner",
+   "returned": "RENUKA PRASAD APPELLANT(S)",
+   "truth": "Renuka Prasad",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "RENUKA PRASAD APPELLANT(S)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d12",
+   "field": "respondent",
+   "returned": "THE STATE REPRESENTED BY ASSISTANT",
+   "truth": "The State represented by Assistant Superintendent of Police",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE REPRESENTED BY ASSISTANT"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d12",
+   "field": "judgment_date",
+   "returned": "2011-04-28",
+   "truth": "2025-05-09",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 2,
+    "quote": "28.04.2011"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d13",
+   "field": "petitioner",
+   "returned": "Mr. Akash, Adv",
+   "truth": "Kotak Mahindra Prime Limited",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Mr. Akash, Adv"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d14",
+   "field": "petitioner",
+   "returned": "Namrata Sadhnani, Advocates",
+   "truth": "Samsung C and T Corporation",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Namrata Sadhnani, Advocates"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d15",
+   "field": "petitioner",
+   "returned": "Rupam Jha, Advs",
+   "truth": "DIC-NCC(JV)",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Rupam Jha, Advs"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d16",
+   "field": "petitioner",
+   "returned": "None",
+   "truth": "Pride Shipping Limited",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "None"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d17",
+   "field": "petitioner",
+   "returned": "Mr. Santanu Ghosh, Adv",
+   "truth": "Axis Finance Limited",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Mr. Santanu Ghosh, Adv"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d18",
+   "field": "petitioner",
+   "returned": "Petitioner (through V/c)",
+   "truth": "Vedwati",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner (through V/c)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d18",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta The"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA The"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d19",
+   "field": "petitioner",
+   "returned": "and Mr. Suhaib Akhtar, Advocates",
+   "truth": "Kashmir Singh & Ors.",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "and Mr. Suhaib Akhtar, Advocates"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d19",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d20",
+   "field": "petitioner",
+   "returned": "Advocates",
+   "truth": "Aashu Chaudhary",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Advocates"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d20",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d20",
+   "field": "outcome",
+   "returned": "dismissed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "lication (BAIL APPLN. 3360/2025) filed by the petitioner before this Court was dismissed as withdrawn on 02.09.2025, with liber"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d21",
+   "field": "petitioner",
+   "returned": "Anjali, Advs",
+   "truth": "Rishi Dev @ Santosh",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Anjali, Advs"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d21",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d21",
+   "field": "outcome",
+   "returned": "dismissed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 1,
+    "quote": "plainant/respondent no.2) and PW-2 Kamla Arya (mother of the complainant), was dismissed. Digitally Signed By:UMANG Signing Dat"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d22",
+   "field": "petitioner",
+   "returned": "Ms. Neelam Sharma, Adv",
+   "truth": "Akshay",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Ms. Neelam Sharma, Adv"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d22",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d22",
+   "field": "citation",
+   "returned": "2025 INSC 1185",
+   "truth": null,
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 4,
+    "quote": "2025 INSC 1185"
+   },
+   "impact": "a citation lookup resolves to a different judgment",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d23",
+   "field": "petitioner",
+   "returned": "Shakuntala Gupta, Advs",
+   "truth": "Ayush",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Shakuntala Gupta, Advs"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d23",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d23",
+   "field": "outcome",
+   "returned": "dismissed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "petitioner during investigation. 5. The applicant\u2019s bail applications were dismissed by the learned JMFC-01, Patiala House"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d24",
+   "field": "petitioner",
+   "returned": "Abhishek Wadhwa, Advocates",
+   "truth": "Mohd. Fareed @ Saif",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Abhishek Wadhwa, Advocates"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d24",
+   "field": "respondent",
+   "returned": "STATE (GOVT.OF NCT OF DELHI) .....Respondent",
+   "truth": "State (Govt. of NCT of Delhi)",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "STATE (GOVT.OF NCT OF DELHI) .....Respondent"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d24",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d24",
+   "field": "citation",
+   "returned": "2025 INSC 1185",
+   "truth": null,
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 5,
+    "quote": "2025 INSC 1185"
+   },
+   "impact": "a citation lookup resolves to a different judgment",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d25",
+   "field": "petitioner",
+   "returned": "Advs. (9871343596)",
+   "truth": "Punam Anil Kumar Dixit",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Advs. (9871343596)"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d25",
+   "field": "respondent",
+   "returned": "INDIAN",
+   "truth": "Indian Railway Catering and Tourism Corporation Limited (IRCTC)",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "INDIAN"
+   },
+   "impact": "a notice or cause-list entry names the wrong party",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d25",
+   "field": "judgment_date",
+   "returned": "2026-09-23",
+   "truth": "2026-12-10",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "23.09.2026"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d25",
+   "field": "outcome",
+   "returned": "allowed",
+   "truth": "dismissed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 6,
+    "quote": "for a period of one year. 13. In view thereof, the petitioner cannot thus be allowed to give a Digitally Signed By:BABLOO S"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d26",
+   "field": "petitioner",
+   "returned": "Mr. Devashree Sharma, Advs",
+   "truth": "Ranjeet Kumar Mehta",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Mr. Devashree Sharma, Advs"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d26",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d26",
+   "field": "outcome",
+   "returned": "dismissed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "dence. (v) The first and second bail applications of the petitioner were dismissed by the learned ASJ, Saket Courts, New D"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d27",
+   "field": "petitioner",
+   "returned": "Chawla, Advs",
+   "truth": "Kuzbayeva Maral @ Maral @ Mehriban",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Chawla, Advs"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d27",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d28",
+   "field": "petitioner",
+   "returned": "Advs",
+   "truth": "Arun Lama",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Advs"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d28",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d28",
+   "field": "outcome",
+   "returned": "dismissed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "n (\u2018Bail Matters 494/2026\u2019) before the learned Special Judge, which came to be dismissed as withdrawn on 16.04.2026. On 01.08.2"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d28",
+   "field": "citation",
+   "returned": "2024:DHC:5007",
+   "truth": null,
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 3,
+    "quote": "2024:DHC:5007"
+   },
+   "impact": "a citation lookup resolves to a different judgment",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d29",
+   "field": "petitioner",
+   "returned": "Mr. Paul John Edison, Advocates",
+   "truth": "Sukash Chandrashekhar @ Sukesh",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Mr. Paul John Edison, Advocates"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d29",
+   "field": "bench",
+   "returned": [
+    "Sachin Datta Sachin"
+   ],
+   "truth": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 2,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "impact": "the order is attributed to the wrong judge",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d30",
+   "field": "petitioner",
+   "returned": "Advocates",
+   "truth": "Harpreet Singh & Anr.",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Advocates"
+   },
+   "impact": "a notice or cause-list entry names the wrong person",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d30",
+   "field": "judgment_date",
+   "returned": "2026-11-04",
+   "truth": "2026-11-19",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "04.11.2026"
+   },
+   "impact": "limitation and appeal deadlines are computed from the wrong date",
+   "high_confidence": true,
+   "note": null
+  },
+  {
+   "doc_id": "d30",
+   "field": "outcome",
+   "returned": "allowed",
+   "truth": "disposed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 15,
+    "quote": "Section 151 CPC and accordingly, prayer (i) of the said application, is hereby allowed. Considering that the suit is pending"
+   },
+   "impact": "a dashboard reports the case as won/lost the wrong way round",
+   "high_confidence": true,
+   "note": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "d01",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "Civil Appeal No. 13542 of 2026",
+    "case_type": "civil_appeal",
+    "petitioner": "Sunil Kumar (totally disable, rep. by wife)",
+    "respondent": "IFFCO Tokio General Insurance Company Ltd.",
+    "judgment_date": "2026-10-15",
+    "bench": [
+     "S.V.N. Bhatti",
+     "N.V. Anjaria"
+    ],
+    "outcome": "allowed",
+    "citation": "2026 INSC 1145",
+    "note": "two connected appeals; second is Civil Appeal 13543/2026",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 21292/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "1145 Civil Appeal @ SLP (C) No. 21292 of 2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Civil Appeal No. 13542 of 2026"
+    },
+    "petitioner": {
+     "value": "\u2026APPELLANT",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "\u2026APPELLANT"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Sunil Kumar (totally disable, rep. by wife)"
+    },
+    "respondent": {
+     "value": "IFFCO TOKIO GENERAL",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "IFFCO TOKIO GENERAL"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "IFFCO Tokio General Insurance Company Ltd."
+    },
+    "judgment_date": {
+     "value": "2026-09-17",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "17.09.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2026-10-15"
+    },
+    "bench": {
+     "value": [
+      "J U D G M E N T N.V. Anjaria"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "J U D G M E N T N.V. ANJARIA, J"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "bench list incomplete",
+     "truth": [
+      "S.V.N. Bhatti",
+      "N.V. Anjaria"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 27,
+      "quote": "41 of 2026 Page 27 of 27 10. Both the appeals accordingly succeed and are allowed in the above terms and to the aforesai"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2026 INSC 1145",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2026 INSC 1145"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026 INSC 1145"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 27,
+    "text_layer_pages": 27,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 29774
+   }
+  },
+  {
+   "doc_id": "d02",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "Criminal Appeal Nos. 429-430 of 2020",
+    "case_type": "criminal_appeal",
+    "petitioner": "Waris",
+    "respondent": "The State of Madhya Pradesh",
+    "judgment_date": "2026-09-24",
+    "bench": [
+     "Vikram Nath",
+     "Sandeep Mehta",
+     "Vijay Bishnoi"
+    ],
+    "outcome": "disposed",
+    "citation": "2026 INSC 1050",
+    "note": "conviction upheld, sentence reduced; appeals 'disposed of'",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "Criminal Appeal 429-430/2020",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "2026 INSC 1050 CRL.A. NOS.429-430 OF 2020"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Criminal Appeal Nos. 429-430 of 2020"
+    },
+    "petitioner": {
+     "value": "\u2026APPELLANT(S)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "\u2026APPELLANT(S)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Waris"
+    },
+    "respondent": {
+     "value": "THE STATE OF",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE OF"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "The State of Madhya Pradesh"
+    },
+    "judgment_date": {
+     "value": "2019-11-18",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 3,
+      "quote": "18.11.2019"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2026-09-24"
+    },
+    "bench": {
+     "value": [
+      "J U D G M E N T Vikram Nath"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "J U D G M E N T VIKRAM NATH, J"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "bench list incomplete",
+     "truth": [
+      "Vikram Nath",
+      "Sandeep Mehta",
+      "Vijay Bishnoi"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 62,
+      "quote": "ced, but the conduct of one who resisted to the extent that her circumstances allowed. She intervened to protect the child a"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": "2026 INSC 1050",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2026 INSC 1050"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026 INSC 1050"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 157,
+    "text_layer_pages": 157,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 222495
+   }
+  },
+  {
+   "doc_id": "d03",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "M.A. Nos. 2553-2554 of 2026",
+    "case_type": "misc_application",
+    "petitioner": "Just Rights for Children Alliance & Anr.",
+    "respondent": "S. Harish & Ors.",
+    "judgment_date": "2026-10-15",
+    "bench": [
+     "J.B. Pardiwala",
+     "K.V. Chandran"
+    ],
+    "outcome": "other",
+    "citation": "2026 INSC 1149",
+    "note": "interim directions; matter posted to 10.12.2026, no final disposal",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "M.A. 2553-2554/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "APPELLATE JURISDICTION M.A. NOS. 2553-2554 OF 2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "M.A. Nos. 2553-2554 of 2026"
+    },
+    "petitioner": {
+     "value": "JUST RIGHTS FOR CHILDREN ALLIANCE & ANR. \u2026APPLICANTS",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "JUST RIGHTS FOR CHILDREN ALLIANCE & ANR. \u2026APPLICANTS"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "token overlap >= 0.75",
+     "truth": "Just Rights for Children Alliance & Anr."
+    },
+    "respondent": {
+     "value": "S. HARISH & ORS. \u2026RESPONDENTS",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "S. HARISH & ORS. \u2026RESPONDENTS"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "S. Harish & Ors."
+    },
+    "judgment_date": {
+     "value": "2026-08-14",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 4,
+      "quote": "14.08.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2026-10-15"
+    },
+    "bench": {
+     "value": [],
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": [
+      "J.B. Pardiwala",
+      "K.V. Chandran"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 51,
+      "quote": "eld the same as not falling foul of the intermediary\u2019s \u201cstandards\u201d, and thus, allowed it to continue in circulation. The rele"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "other"
+    },
+    "citation": {
+     "value": "2026 INSC 1149",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2026 INSC 1149"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026 INSC 1149"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 137,
+    "text_layer_pages": 137,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 184211
+   }
+  },
+  {
+   "doc_id": "d04",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "SLP (C) No. 15605 of 2026",
+    "case_type": "slp",
+    "petitioner": "Vijay Ghanshyam Gadiya",
+    "respondent": "Union of India & Anr.",
+    "judgment_date": "2026-09-02",
+    "bench": [
+     "Dipankar Datta",
+     "Sheel Nagu"
+    ],
+    "outcome": "allowed",
+    "citation": "2026 INSC 947",
+    "note": "civil appeal itself is unnumbered ('CIVIL APPEAL NO. OF 2026'); the SLP is the only case number on the document",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 15605/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "OF 2026 [ARISING OUT OF SLP (CIVIL) NO. 15605 OF 2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "SLP (C) No. 15605 of 2026"
+    },
+    "petitioner": {
+     "value": "VIJAY GHANSHYAM GADIYA \u2026 APPELLANT",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "VIJAY GHANSHYAM GADIYA \u2026 APPELLANT"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "token overlap >= 0.75",
+     "truth": "Vijay Ghanshyam Gadiya"
+    },
+    "respondent": {
+     "value": "",
+     "confidence": 0.0,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": "Union of India & Anr."
+    },
+    "judgment_date": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": "2026-09-02"
+    },
+    "bench": {
+     "value": [
+      "O R D E R Dipankar Datta"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "O R D E R DIPANKAR DATTA, J"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "bench list incomplete",
+     "truth": [
+      "Dipankar Datta",
+      "Sheel Nagu"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 3,
+      "quote": "one who passed the order dated 8th October, 2025. 9. The civil appeal stands allowed. 4 10. Pending application(s), if"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2026 INSC 947",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2026 INSC 947"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026 INSC 947"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 4,
+    "text_layer_pages": 4,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 5382
+   }
+  },
+  {
+   "doc_id": "d05",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "SLP (C) No. 12895 of 2026",
+    "case_type": "slp",
+    "petitioner": "Uttar Pradesh Subordinate Service Selection Commission",
+    "respondent": "Ashok Yadav & Ors.",
+    "judgment_date": "2026-09-09",
+    "bench": [
+     "Manoj Misra",
+     "Vijay Bishnoi"
+    ],
+    "outcome": "allowed",
+    "citation": "2026 INSC 991",
+    "note": "civil appeal unnumbered; signed order says 'appeal is allowed'",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 12895/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "l Appeal No(s). /2026 @ SLP (C) No(s).12895/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "SLP (C) No. 12895 of 2026"
+    },
+    "petitioner": {
+     "value": "\u2026..Appellant",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "\u2026..Appellant"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Uttar Pradesh Subordinate Service Selection Commission"
+    },
+    "respondent": {
+     "value": "ASHOK YADAV & ORS",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "ASHOK YADAV & ORS"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Ashok Yadav & Ors."
+    },
+    "judgment_date": {
+     "value": "2026-03-20",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "20.03.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2026-09-09"
+    },
+    "bench": {
+     "value": [
+      "Manoj Misra Hon"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 24,
+      "quote": "JUSTICE MANOJ MISRA HON"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Manoj Misra",
+      "Vijay Bishnoi"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 4,
+      "quote": "missal of the intra court appeal, a review petition was filed, which came to be allowed by the impugned order holding that the"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2026 INSC 991",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2026 INSC 991"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026 INSC 991"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 25,
+    "text_layer_pages": 25,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 25223
+   }
+  },
+  {
+   "doc_id": "d06",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "SLP (Crl.) No. 13533 of 2025",
+    "case_type": "slp",
+    "petitioner": "Govind Mandavi",
+    "respondent": "State of Chhattisgarh",
+    "judgment_date": "2025-12-08",
+    "bench": [
+     "Vikram Nath",
+     "Sandeep Mehta"
+    ],
+    "outcome": "allowed",
+    "citation": "2025 INSC 1399",
+    "note": "criminal appeal unnumbered; appellant acquitted",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 13533/2025",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "F 2025 (Arising out of SLP (Crl.) No(s).13533 of 2025"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "SLP (Crl.) No. 13533 of 2025"
+    },
+    "petitioner": {
+     "value": "\u2026.APPELLANT(S)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "\u2026.APPELLANT(S)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Govind Mandavi"
+    },
+    "respondent": {
+     "value": "STATE OF CHATTISGARH",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE OF CHATTISGARH"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "spelling variant (similarity 0.97)",
+     "truth": "State of Chhattisgarh"
+    },
+    "judgment_date": {
+     "value": "2021-04-17",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 4,
+      "quote": "17/04/2021"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2025-12-08"
+    },
+    "bench": {
+     "value": [],
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": [
+      "Vikram Nath",
+      "Sandeep Mehta"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 35,
+      "quote": "hwith from custody, if not required in any other case. 50. The appeal stands allowed accordingly. 51. Pending application(s"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2025 INSC 1399",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 1399"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 1399"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 35,
+    "text_layer_pages": 35,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 43208
+   }
+  },
+  {
+   "doc_id": "d07",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "SLP (CRL.) No. 11287 of 2025",
+    "case_type": "slp",
+    "petitioner": "K.P. Kirankumar @ Kiran",
+    "respondent": "State by Peenya Police",
+    "judgment_date": "2025-12-19",
+    "bench": [
+     "Manoj Misra",
+     "Joymalya Bagchi"
+    ],
+    "outcome": "dismissed",
+    "citation": "2025 INSC 1473",
+    "note": "criminal appeal unnumbered; 'dismiss the appeal'",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 11287/2025",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "/2025 (Arising out of SLP (CRL.) No. 11287/2025"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "SLP (CRL.) No. 11287 of 2025"
+    },
+    "petitioner": {
+     "value": "\u2026.Appellant(s)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "\u2026.Appellant(s)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "K.P. Kirankumar @ Kiran"
+    },
+    "respondent": {
+     "value": "State by Peenya Police",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "State by Peenya Police"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "State by Peenya Police"
+    },
+    "judgment_date": {
+     "value": "2010-11-22",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "22.11.2010"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2025-12-19"
+    },
+    "bench": {
+     "value": [],
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": [
+      "Manoj Misra",
+      "Joymalya Bagchi"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 5,
+      "quote": "proved its case beyond reasonable doubt. Accordingly, the Criminal Appeal was dismissed vide order dated 05.02.2025. The Court"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "dismissed"
+    },
+    "citation": {
+     "value": "2025 INSC 1473",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 1473"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 1473"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 15,
+    "text_layer_pages": 15,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 22744
+   }
+  },
+  {
+   "doc_id": "d08",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "Criminal Appeal No. 5641 of 2024",
+    "case_type": "criminal_appeal",
+    "petitioner": "Govind",
+    "respondent": "State of Haryana",
+    "judgment_date": "2025-11-14",
+    "bench": [
+     "J.K. Maheshwari",
+     "Vijay Bishnoi"
+    ],
+    "outcome": "allowed",
+    "citation": "2025 INSC 1318",
+    "note": "conviction set aside, appellant acquitted",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "Criminal Appeal 5641/2024",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "APPELLATE JURISDICTION CRIMINAL APPEAL NO. 5641 OF 2024"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Criminal Appeal No. 5641 of 2024"
+    },
+    "petitioner": {
+     "value": "APPELLANT",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "APPELLANT"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Govind"
+    },
+    "respondent": {
+     "value": "STATE OF HARYANA",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE OF HARYANA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "State of Haryana"
+    },
+    "judgment_date": {
+     "value": "2016-06-12",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 2,
+      "quote": "12.06.2016"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2025-11-14"
+    },
+    "bench": {
+     "value": [
+      "J U D G M E N T J.K. Maheshwari"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "J U D G M E N T J.K. MAHESHWARI, J"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "bench list incomplete",
+     "truth": [
+      "J.K. Maheshwari",
+      "Vijay Bishnoi"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 22,
+      "quote": "iminal jurisprudence, as discussed hereinabove. Accordingly, the appeal stands allowed. The judgment of the High Court and als"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2025 INSC 1318",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 1318"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 1318"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 23,
+    "text_layer_pages": 23,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 29556
+   }
+  },
+  {
+   "doc_id": "d09",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "SLP (Crl.) No. 11160-11161 of 2024",
+    "case_type": "slp",
+    "petitioner": "T. Manjunath",
+    "respondent": "The State of Karnataka",
+    "judgment_date": "2025-11-10",
+    "bench": [
+     "Vikram Nath",
+     "Sandeep Mehta"
+    ],
+    "outcome": "disposed",
+    "citation": "2025 INSC 1356",
+    "note": "criminal appeal unnumbered; remitted to trial court, appeals disposed of",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 11160-11161/2024",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "F 2025 (Arising out of SLP(Crl.) No(s). 11160-11161 of 2024"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "SLP (Crl.) No. 11160-11161 of 2024"
+    },
+    "petitioner": {
+     "value": "\u2026.APPELLANT(S)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "\u2026.APPELLANT(S)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "T. Manjunath"
+    },
+    "respondent": {
+     "value": "THE STATE OF KARNATAKA",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE OF KARNATAKA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "The State of Karnataka"
+    },
+    "judgment_date": {
+     "value": "2012-06-13",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 19,
+      "quote": "13/06/2012"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2025-11-10"
+    },
+    "bench": {
+     "value": [],
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": [
+      "Vikram Nath",
+      "Sandeep Mehta"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "sions Court & Special Court, Bengaluru4. By the impugned order, the High Court allowed the revision petition filed by the Sta"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": "2025 INSC 1356",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 1356"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 1356"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 38,
+    "text_layer_pages": 38,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 41054
+   }
+  },
+  {
+   "doc_id": "d10",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "Criminal Appeal Nos. 3528-3534 of 2025",
+    "case_type": "criminal_appeal",
+    "petitioner": "State of Karnataka",
+    "respondent": "Sri Darshan etc.",
+    "judgment_date": "2025-08-14",
+    "bench": [
+     "J.B. Pardiwala"
+    ],
+    "outcome": "allowed",
+    "citation": "2025 INSC 979",
+    "note": "bail orders set aside; 'all these appeals are allowed'",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "Criminal Appeal 3528-3534/2025",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "PPELLATE JURISDICTION CRIMINAL APPEAL NOS. 3528 - 3534 OF 2025"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Criminal Appeal Nos. 3528-3534 of 2025"
+    },
+    "petitioner": {
+     "value": "APPELLANT",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "APPELLANT"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "State of Karnataka"
+    },
+    "respondent": {
+     "value": "SRI DARSHAN ETC",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "SRI DARSHAN ETC"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Sri Darshan etc."
+    },
+    "judgment_date": {
+     "value": "2024-12-13",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "13.12.2024"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2025-08-14"
+    },
+    "bench": {
+     "value": [
+      "J U D G M E N T R. Mahadevan"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "J U D G M E N T R. MAHADEVAN, J"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "J.B. Pardiwala"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 8,
+      "quote": "eport submitted by the prison authorities. 10. Ultimately, the High Court allowed the criminal petitions and enlarged the"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2025 INSC 979",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 979"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 979"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 66,
+    "text_layer_pages": 66,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 107138
+   }
+  },
+  {
+   "doc_id": "d11",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "SLP (Crl.) No. 9446-9447 of 2025",
+    "case_type": "slp",
+    "petitioner": "Nadeem Ahamed",
+    "respondent": "The State of West Bengal",
+    "judgment_date": "2025-08-05",
+    "bench": [
+     "Aravind Kumar",
+     "Sandeep Mehta"
+    ],
+    "outcome": "allowed",
+    "citation": "2025 INSC 993",
+    "note": "criminal appeal unnumbered; impugned judgments quashed, appeals allowed",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "SLP 9446-9447/2025",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "F 2025 (Arising out of SLP (Crl.) No (s). 9446-9447 of 2025"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "SLP (Crl.) No. 9446-9447 of 2025"
+    },
+    "petitioner": {
+     "value": "NADEEM AHAMED \u2026.APPELLANT(S)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "NADEEM AHAMED \u2026.APPELLANT(S)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Nadeem Ahamed"
+    },
+    "respondent": {
+     "value": "THE STATE OF",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE OF"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "The State of West Bengal"
+    },
+    "judgment_date": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": "2025-08-05"
+    },
+    "bench": {
+     "value": [],
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "loud_missing",
+     "detail": "",
+     "truth": [
+      "Aravind Kumar",
+      "Sandeep Mehta"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 23,
+      "quote": "from custody forthwith, if not wanted in any other case. 34. The appeals are allowed accordingly. 24 SLP (Crl.) No (s). 9"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2025 INSC 993",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 993"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 993"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 24,
+    "text_layer_pages": 24,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 29027
+   }
+  },
+  {
+   "doc_id": "d12",
+   "court": "supreme_court",
+   "truth": {
+    "court": "supreme_court",
+    "case_number": "Criminal Appeal Nos. 3189-3190 of 2023",
+    "case_type": "criminal_appeal",
+    "petitioner": "Renuka Prasad",
+    "respondent": "The State represented by Assistant Superintendent of Police",
+    "judgment_date": "2025-05-09",
+    "bench": [
+     "Sudhanshu Dhulia",
+     "K. Vinod Chandran"
+    ],
+    "outcome": "allowed",
+    "citation": "2025 INSC 657",
+    "note": "connected appeals 3399/2024 and 85-86/2024 also listed",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "supreme_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE SUPREME COURT OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "supreme_court"
+    },
+    "case_number": {
+     "value": "Criminal Appeal 3189-90/2023",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "SC 657 Page 1 of 49 Crl. A. Nos. 3189-90 of 2023"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Criminal Appeal Nos. 3189-3190 of 2023"
+    },
+    "petitioner": {
+     "value": "RENUKA PRASAD APPELLANT(S)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "RENUKA PRASAD APPELLANT(S)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Renuka Prasad"
+    },
+    "respondent": {
+     "value": "THE STATE REPRESENTED BY ASSISTANT",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE REPRESENTED BY ASSISTANT"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "The State represented by Assistant Superintendent of Police"
+    },
+    "judgment_date": {
+     "value": "2011-04-28",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 2,
+      "quote": "28.04.2011"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2025-05-09"
+    },
+    "bench": {
+     "value": [
+      "J U D G E M E N T K. Vinod Chandran"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "J U D G E M E N T K. VINOD CHANDRAN, J"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "bench list incomplete",
+     "truth": [
+      "Sudhanshu Dhulia",
+      "K. Vinod Chandran"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 32,
+      "quote": "one link in the chain of proof, and the other links must be forged in manner allowed by law.\u201d (Paragraph 10) 31. Nares"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": "2025 INSC 657",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 1,
+      "quote": "2025 INSC 657"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2025 INSC 657"
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 49,
+    "text_layer_pages": 49,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 63741
+   }
+  },
+  {
+   "doc_id": "d13",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "ARB.P. 2136/2025",
+    "case_type": "arbitration_petition",
+    "petitioner": "Kotak Mahindra Prime Limited",
+    "respondent": "Premchand Sharma",
+    "judgment_date": "2026-12-01",
+    "bench": [
+     "Om Prakash Shukla"
+    ],
+    "outcome": "dismissed",
+    "citation": null,
+    "note": "dismissed as withdrawn",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "ARB.P. 2136/2025",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "o. DLHC011056822025 + ARB.P. 2136/2025"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "ARB.P. 2136/2025"
+    },
+    "petitioner": {
+     "value": "Mr. Akash, Adv",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Mr. Akash, Adv"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Kotak Mahindra Prime Limited"
+    },
+    "respondent": {
+     "value": "PREMCHAND SHARMA",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "PREMCHAND SHARMA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Premchand Sharma"
+    },
+    "judgment_date": {
+     "value": "2026-12-01",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "01.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-01"
+    },
+    "bench": {
+     "value": [
+      "Om Prakash Shukla"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Om Prakash Shukla"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 1,
+      "quote": "ve and liberty, as aforesaid, is granted. 3. The petition is, accordingly, dismissed as withdrawn. OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "dismissed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 817
+   }
+  },
+  {
+   "doc_id": "d14",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "OMP (ENF.) (COMM.) 248/2025",
+    "case_type": "commercial_execution",
+    "petitioner": "Samsung C and T Corporation",
+    "respondent": "The State Trading Corporation of India Ltd",
+    "judgment_date": "2026-12-01",
+    "bench": [
+     "Om Prakash Shukla"
+    ],
+    "outcome": "dismissed",
+    "citation": null,
+    "note": "decree holder / judgment debtor caption; dismissed as withdrawn",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "OMP(ENF)(COMM) 248/2025",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "o. DLHC010859542025 + OMP (ENF.) (COMM.) 248/2025"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "OMP (ENF.) (COMM.) 248/2025"
+    },
+    "petitioner": {
+     "value": "Namrata Sadhnani, Advocates",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Namrata Sadhnani, Advocates"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Samsung C and T Corporation"
+    },
+    "respondent": {
+     "value": "THE STATE TRADING CORPORATION OF INDIA LTD",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE TRADING CORPORATION OF INDIA LTD"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "The State Trading Corporation of India Ltd"
+    },
+    "judgment_date": {
+     "value": "2026-12-01",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "01.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-01"
+    },
+    "bench": {
+     "value": [
+      "Om Prakash Shukla"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Om Prakash Shukla"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 1,
+      "quote": "ses. 2. Leave and liberty as aforesaid is granted. 3. The petition is dismissed as withdrawn. Pending application(s) a"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "dismissed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 1063
+   }
+  },
+  {
+   "doc_id": "d15",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "OMP (ENF.) (COMM.) 201/2022",
+    "case_type": "commercial_execution",
+    "petitioner": "DIC-NCC(JV)",
+    "respondent": "National Highways Authority of India",
+    "judgment_date": "2026-12-02",
+    "bench": [
+     "Om Prakash Shukla"
+    ],
+    "outcome": "dismissed",
+    "citation": null,
+    "note": "dismissed as withdrawn",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "OMP(ENF)(COMM) 201/2022",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "o. DLHC010387142022 + OMP (ENF.) (COMM.) 201/2022"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "OMP (ENF.) (COMM.) 201/2022"
+    },
+    "petitioner": {
+     "value": "Rupam Jha, Advs",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Rupam Jha, Advs"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "DIC-NCC(JV)"
+    },
+    "respondent": {
+     "value": "NATIONAL HIGHWAYS AUTHORITY OF INDIA",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "NATIONAL HIGHWAYS AUTHORITY OF INDIA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "National Highways Authority of India"
+    },
+    "judgment_date": {
+     "value": "2026-12-02",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "02.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-02"
+    },
+    "bench": {
+     "value": [
+      "Om Prakash Shukla"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Om Prakash Shukla"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 1,
+      "quote": "ave and liberty as aforesaid, is granted. 3. The petition is, accordingly, dismissed as withdrawn. OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "dismissed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 953
+   }
+  },
+  {
+   "doc_id": "d16",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "O.M.P. (COMM) 83/2020",
+    "case_type": "commercial_original_petition",
+    "petitioner": "Pride Shipping Limited",
+    "respondent": "MMTC Limited & Another",
+    "judgment_date": "2026-12-04",
+    "bench": [
+     "Om Prakash Shukla"
+    ],
+    "outcome": "dismissed",
+    "citation": null,
+    "note": "dismissed for want of prosecution",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "OMP(I)(COMM) 83/2020",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "o. DLHC010100762020 + O.M.P. (COMM) 83/2020"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "O.M.P. (COMM) 83/2020"
+    },
+    "petitioner": {
+     "value": "None",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "None"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Pride Shipping Limited"
+    },
+    "respondent": {
+     "value": "MMTC LIMITED & ANOTHER",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "MMTC LIMITED & ANOTHER"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "MMTC Limited & Another"
+    },
+    "judgment_date": {
+     "value": "2026-12-04",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "04.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-04"
+    },
+    "bench": {
+     "value": [
+      "Om Prakash Shukla"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Om Prakash Shukla"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 1,
+      "quote": "wo occasions i.e., 12.08.2026 and 17.09.2026. 3. Accordingly, the case is dismissed for want of prosecution. OM PRAKA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "dismissed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 930
+   }
+  },
+  {
+   "doc_id": "d17",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "O.M.P.(I) (COMM.) 433/2026",
+    "case_type": "commercial_original_petition",
+    "petitioner": "Axis Finance Limited",
+    "respondent": "Dankuni Medical Educational Trust & Ors.",
+    "judgment_date": "2026-12-01",
+    "bench": [
+     "Om Prakash Shukla"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "OMP(I)(COMM) 433/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "O.M.P.(I) (COMM.) 433/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "O.M.P.(I) (COMM.) 433/2026"
+    },
+    "petitioner": {
+     "value": "Mr. Santanu Ghosh, Adv",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Mr. Santanu Ghosh, Adv"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Axis Finance Limited"
+    },
+    "respondent": {
+     "value": "DANKUNI MEDICAL EDUCATIONAL",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "DANKUNI MEDICAL EDUCATIONAL"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "token overlap >= 0.75",
+     "truth": "Dankuni Medical Educational Trust & Ors."
+    },
+    "judgment_date": {
+     "value": "2026-12-01",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "01.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-01"
+    },
+    "bench": {
+     "value": [
+      "Om Prakash Shukla"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE OM PRAKASH SHUKLA"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Om Prakash Shukla"
+     ]
+    },
+    "outcome": {
+     "value": "disposed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "nstrued as an expression of opinion of the dispute. 9. The petition stands disposed of in the aforesaid terms. Pending app"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 2,
+    "text_layer_pages": 2,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 2750
+   }
+  },
+  {
+   "doc_id": "d18",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "W.P.(CRL) 3864/2026",
+    "case_type": "writ_petition_criminal",
+    "petitioner": "Vedwati",
+    "respondent": "State (Govt. of NCT of Delhi) & Ors.",
+    "judgment_date": "2026-12-15",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "W.P.(CRL) 3864/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "W.P.(CRL) 3864/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "W.P.(CRL) 3864/2026"
+    },
+    "petitioner": {
+     "value": "Petitioner (through V/c)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Petitioner (through V/c)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Vedwati"
+    },
+    "respondent": {
+     "value": "STATE (GOVT. OF NCT OF DELHI) & ORS",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE (GOVT. OF NCT OF DELHI) & ORS"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "State (Govt. of NCT of Delhi) & Ors."
+    },
+    "judgment_date": {
+     "value": "2026-12-15",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "15.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-15"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta The"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA The"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "disposed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "tation to which the officials complained against are attached, the petition is disposed of with the following directions:- i"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 3,
+    "text_layer_pages": 3,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 4404
+   }
+  },
+  {
+   "doc_id": "d19",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "CRL.M.C. 8926/2026",
+    "case_type": "criminal_misc_case",
+    "petitioner": "Kashmir Singh & Ors.",
+    "respondent": "State NCT of Delhi",
+    "judgment_date": "2026-12-15",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "allowed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand",
+    "note": "paragraph 7 allows the petition and sets aside the impugned order; paragraph 9 records pending applications as disposed of"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "CRL.M.C. 8926/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "CRL.M.C. 8926/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "CRL.M.C. 8926/2026"
+    },
+    "petitioner": {
+     "value": "and Mr. Suhaib Akhtar, Advocates",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "and Mr. Suhaib Akhtar, Advocates"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Kashmir Singh & Ors."
+    },
+    "respondent": {
+     "value": "STATE NCT OF DELLHI",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE NCT OF DELLHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "spelling variant (similarity 0.97)",
+     "truth": "State NCT of Delhi"
+    },
+    "judgment_date": {
+     "value": "2026-12-15",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "15.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-15"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 3,
+      "quote": "ine, rather than by shutting out the defence. 7. Accordingly, the petition is allowed; the impugned order dated 19.11.2026 i"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "allowed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 4,
+    "text_layer_pages": 4,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 5956
+   }
+  },
+  {
+   "doc_id": "d20",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "BAIL APPLN. 1748/2026",
+    "case_type": "bail_application",
+    "petitioner": "Aashu Chaudhary",
+    "respondent": "The State of NCT of Delhi",
+    "judgment_date": "2026-12-07",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Bail Application 1748/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "BAIL APPLN. 1748/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "BAIL APPLN. 1748/2026"
+    },
+    "petitioner": {
+     "value": "Advocates",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Advocates"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Aashu Chaudhary"
+    },
+    "respondent": {
+     "value": "THE STATE OF NCT OF DELHI",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE OF NCT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "The State of NCT of Delhi"
+    },
+    "judgment_date": {
+     "value": "2026-12-07",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "07.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-07"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "lication (BAIL APPLN. 3360/2025) filed by the petitioner before this Court was dismissed as withdrawn on 02.09.2025, with liber"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 6,
+    "text_layer_pages": 6,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 11215
+   }
+  },
+  {
+   "doc_id": "d21",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "CRL.M.C. 1752/2026",
+    "case_type": "criminal_misc_case",
+    "petitioner": "Rishi Dev @ Santosh",
+    "respondent": "The State Govt. of NCT of Delhi and Anr.",
+    "judgment_date": "2026-12-15",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "CRL.M.C. 1752/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "CRL.M.C. 1752/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "CRL.M.C. 1752/2026"
+    },
+    "petitioner": {
+     "value": "Anjali, Advs",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Anjali, Advs"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Rishi Dev @ Santosh"
+    },
+    "respondent": {
+     "value": "THE STATE GOVT. OF NCT OF DELHI AND ANR",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE GOVT. OF NCT OF DELHI AND ANR"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "The State Govt. of NCT of Delhi and Anr."
+    },
+    "judgment_date": {
+     "value": "2026-12-15",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "15.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-15"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 1,
+      "quote": "plainant/respondent no.2) and PW-2 Kamla Arya (mother of the complainant), was dismissed. Digitally Signed By:UMANG Signing Dat"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 6,
+    "text_layer_pages": 6,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 10740
+   }
+  },
+  {
+   "doc_id": "d22",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "CRL.A. 963/2026",
+    "case_type": "criminal_appeal",
+    "petitioner": "Akshay",
+    "respondent": "State NCT of Delhi",
+    "judgment_date": "2026-12-08",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "note": "suspension of sentence application disposed of",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Criminal Appeal 963/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "CRL.A. 963/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "CRL.A. 963/2026"
+    },
+    "petitioner": {
+     "value": "Ms. Neelam Sharma, Adv",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Ms. Neelam Sharma, Adv"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Akshay"
+    },
+    "respondent": {
+     "value": "STATE NCT OF DELHI",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE NCT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "State NCT of Delhi"
+    },
+    "judgment_date": {
+     "value": "2026-12-08",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "08.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-08"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "disposed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 3,
+      "quote": "the appellate court finds that due to practical reasons such appeals cannot be disposed of expeditiously the appellate court m"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": "2025 INSC 1185",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 4,
+      "quote": "2025 INSC 1185"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 6,
+    "text_layer_pages": 6,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 10105
+   }
+  },
+  {
+   "doc_id": "d23",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "BAIL APPLN. 5181/2026",
+    "case_type": "bail_application",
+    "petitioner": "Ayush",
+    "respondent": "State Govt. of NCT of Delhi",
+    "judgment_date": "2026-12-07",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Bail Application 5181/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "BAIL APPLN. 5181/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "BAIL APPLN. 5181/2026"
+    },
+    "petitioner": {
+     "value": "Shakuntala Gupta, Advs",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Shakuntala Gupta, Advs"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Ayush"
+    },
+    "respondent": {
+     "value": "STATE GOVT. OF NCT OF DELHI .....Respondent",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE GOVT. OF NCT OF DELHI .....Respondent"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "near",
+     "detail": "token overlap >= 0.75",
+     "truth": "State Govt. of NCT of Delhi"
+    },
+    "judgment_date": {
+     "value": "2026-12-07",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "07.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-07"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "petitioner during investigation. 5. The applicant\u2019s bail applications were dismissed by the learned JMFC-01, Patiala House"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 7,
+    "text_layer_pages": 7,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 11983
+   }
+  },
+  {
+   "doc_id": "d24",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "CRL.A. 673/2026",
+    "case_type": "criminal_appeal",
+    "petitioner": "Mohd. Fareed @ Saif",
+    "respondent": "State (Govt. of NCT of Delhi)",
+    "judgment_date": "2026-12-16",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Criminal Appeal 673/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "CRL.A.673/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "CRL.A. 673/2026"
+    },
+    "petitioner": {
+     "value": "Abhishek Wadhwa, Advocates",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Abhishek Wadhwa, Advocates"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Mohd. Fareed @ Saif"
+    },
+    "respondent": {
+     "value": "STATE (GOVT.OF NCT OF DELHI) .....Respondent",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE (GOVT.OF NCT OF DELHI) .....Respondent"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "State (Govt. of NCT of Delhi)"
+    },
+    "judgment_date": {
+     "value": "2026-12-16",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "16.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-16"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "disposed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 4,
+      "quote": "the appellate court finds that due to practical reasons such appeals cannot be disposed of expeditiously the appellate court m"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": "2025 INSC 1185",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 5,
+      "quote": "2025 INSC 1185"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 7,
+    "text_layer_pages": 7,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 12408
+   }
+  },
+  {
+   "doc_id": "d25",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "W.P.(C) 17139/2026",
+    "case_type": "writ_petition_civil",
+    "petitioner": "Punam Anil Kumar Dixit",
+    "respondent": "Indian Railway Catering and Tourism Corporation Limited (IRCTC)",
+    "judgment_date": "2026-12-10",
+    "bench": [
+     "Saurabh Banerjee"
+    ],
+    "outcome": "dismissed",
+    "citation": null,
+    "note": "dismissed in limine; digital-signature date is 16.12.2026, after the decision date",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "W.P.(C) 17139/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "W.P.(C) 17139/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "W.P.(C) 17139/2026"
+    },
+    "petitioner": {
+     "value": "Advs. (9871343596)",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Advs. (9871343596)"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Punam Anil Kumar Dixit"
+    },
+    "respondent": {
+     "value": "INDIAN",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "INDIAN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Indian Railway Catering and Tourism Corporation Limited (IRCTC)"
+    },
+    "judgment_date": {
+     "value": "2026-09-23",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "23.09.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2026-12-10"
+    },
+    "bench": {
+     "value": [
+      "Saurabh Banerjee"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SAURABH BANERJEE"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Saurabh Banerjee"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 6,
+      "quote": "for a period of one year. 13. In view thereof, the petitioner cannot thus be allowed to give a Digitally Signed By:BABLOO S"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "dismissed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 8,
+    "text_layer_pages": 8,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 13734
+   }
+  },
+  {
+   "doc_id": "d26",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "BAIL APPLN. 4211/2026",
+    "case_type": "bail_application",
+    "petitioner": "Ranjeet Kumar Mehta",
+    "respondent": "The State Govt of NCT of Delhi",
+    "judgment_date": "2026-12-07",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Bail Application 4211/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "BAIL APPLN. 4211/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "BAIL APPLN. 4211/2026"
+    },
+    "petitioner": {
+     "value": "Mr. Devashree Sharma, Advs",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Mr. Devashree Sharma, Advs"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Ranjeet Kumar Mehta"
+    },
+    "respondent": {
+     "value": "THE STATE GOVT OF NCT OF DELHI",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "THE STATE GOVT OF NCT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "The State Govt of NCT of Delhi"
+    },
+    "judgment_date": {
+     "value": "2026-12-07",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "07.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-07"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "dence. (v) The first and second bail applications of the petitioner were dismissed by the learned ASJ, Saket Courts, New D"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 10,
+    "text_layer_pages": 10,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 12657
+   }
+  },
+  {
+   "doc_id": "d27",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "BAIL APPLN. 4212/2026",
+    "case_type": "bail_application",
+    "petitioner": "Kuzbayeva Maral @ Maral @ Mehriban",
+    "respondent": "State NCT of Delhi",
+    "judgment_date": "2026-12-07",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Bail Application 4212/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "BAIL APPLN. 4212/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "BAIL APPLN. 4212/2026"
+    },
+    "petitioner": {
+     "value": "Chawla, Advs",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Chawla, Advs"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Kuzbayeva Maral @ Maral @ Mehriban"
+    },
+    "respondent": {
+     "value": "STATE NCT OF DELHI",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE NCT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "State NCT of Delhi"
+    },
+    "judgment_date": {
+     "value": "2026-12-07",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "07.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-07"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "disposed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 9,
+      "quote": "FRRO, Delhi for information and necessary compliance. 19. The application is disposed of in the above terms. Pending Digital"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 10,
+    "text_layer_pages": 10,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 16339
+   }
+  },
+  {
+   "doc_id": "d28",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "BAIL APPLN. 3198/2026",
+    "case_type": "bail_application",
+    "petitioner": "Arun Lama",
+    "respondent": "State",
+    "judgment_date": "2026-12-07",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "Bail Application 3198/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "BAIL APPLN. 3198/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "BAIL APPLN. 3198/2026"
+    },
+    "petitioner": {
+     "value": "Advs",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Advs"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Arun Lama"
+    },
+    "respondent": {
+     "value": "STATE",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "STATE"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "State"
+    },
+    "judgment_date": {
+     "value": "2026-12-07",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "07.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-07"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "dismissed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 2,
+      "quote": "n (\u2018Bail Matters 494/2026\u2019) before the learned Special Judge, which came to be dismissed as withdrawn on 16.04.2026. On 01.08.2"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": "2024:DHC:5007",
+     "confidence": 0.9,
+     "method": "first citation string",
+     "evidence": {
+      "page": 3,
+      "quote": "2024:DHC:5007"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 15,
+    "text_layer_pages": 15,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 28720
+   }
+  },
+  {
+   "doc_id": "d29",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "W.P.(CRL) 3783/2026",
+    "case_type": "writ_petition_criminal",
+    "petitioner": "Sukash Chandrashekhar @ Sukesh",
+    "respondent": "Union of India",
+    "judgment_date": "2026-12-15",
+    "bench": [
+     "Sachin Datta"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "W.P.(CRL) 3783/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "W.P.(CRL) 3783/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "W.P.(CRL) 3783/2026"
+    },
+    "petitioner": {
+     "value": "Mr. Paul John Edison, Advocates",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Mr. Paul John Edison, Advocates"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Sukash Chandrashekhar @ Sukesh"
+    },
+    "respondent": {
+     "value": "UNION OF INDIA AND ORS",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "UNION OF INDIA AND ORS"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Union of India"
+    },
+    "judgment_date": {
+     "value": "2026-12-15",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "15.12.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "2026-12-15"
+    },
+    "bench": {
+     "value": [
+      "Sachin Datta Sachin"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 2,
+      "quote": "JUSTICE SACHIN DATTA SACHIN"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": [
+      "Sachin Datta"
+     ]
+    },
+    "outcome": {
+     "value": "disposed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 15,
+      "quote": "subject matter of the trial/s which have to be conducted. 27. The petition is disposed of in the above terms. Pending applicat"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 15,
+    "text_layer_pages": 15,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 25615
+   }
+  },
+  {
+   "doc_id": "d30",
+   "court": "delhi_high_court",
+   "truth": {
+    "court": "delhi_high_court",
+    "case_number": "CM(M) 2236/2026",
+    "case_type": "civil_misc_main",
+    "petitioner": "Harpreet Singh & Anr.",
+    "respondent": "Sarabjit Kaur",
+    "judgment_date": "2026-11-19",
+    "bench": [
+     "Ajay Digpaul"
+    ],
+    "outcome": "disposed",
+    "citation": null,
+    "note": "reserved 04.11.2026, decided 19.11.2026; also carries an uploading date",
+    "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+   },
+   "fields": {
+    "court": {
+     "value": "delhi_high_court",
+     "confidence": 0.9,
+     "method": "first court phrase",
+     "evidence": {
+      "page": 1,
+      "quote": "IN THE HIGH COURT OF DELHI"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "delhi_high_court"
+    },
+    "case_number": {
+     "value": "CM(M) 2236/2026",
+     "confidence": 0.9,
+     "method": "first case-number match",
+     "evidence": {
+      "page": 1,
+      "quote": "CM(M) 2236/2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "CM(M) 2236/2026"
+    },
+    "petitioner": {
+     "value": "Advocates",
+     "confidence": 0.9,
+     "method": "last line before VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "Advocates"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "Harpreet Singh & Anr."
+    },
+    "respondent": {
+     "value": "SARABJIT KAUR",
+     "confidence": 0.9,
+     "method": "first line after VERSUS",
+     "evidence": {
+      "page": 1,
+      "quote": "SARABJIT KAUR"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": "Sarabjit Kaur"
+    },
+    "judgment_date": {
+     "value": "2026-11-04",
+     "confidence": 0.9,
+     "method": "first date in document",
+     "evidence": {
+      "page": 1,
+      "quote": "04.11.2026"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "2026-11-19"
+    },
+    "bench": {
+     "value": [
+      "Ajay Digpaul"
+     ],
+     "confidence": 0.9,
+     "method": "first judge name",
+     "evidence": {
+      "page": 1,
+      "quote": "JUSTICE AJAY DIGPAUL"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": [
+      "Ajay Digpaul"
+     ]
+    },
+    "outcome": {
+     "value": "allowed",
+     "confidence": 0.9,
+     "method": "first outcome keyword",
+     "evidence": {
+      "page": 15,
+      "quote": "Section 151 CPC and accordingly, prayer (i) of the said application, is hereby allowed. Considering that the suit is pending"
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "silent_wrong",
+     "detail": "",
+     "truth": "disposed"
+    },
+    "citation": {
+     "value": null,
+     "confidence": 0.0,
+     "method": "baseline",
+     "evidence": {
+      "page": 1,
+      "quote": ""
+     },
+     "alternatives": [],
+     "note": null,
+     "verdict": "correct",
+     "detail": "",
+     "truth": null
+    }
+   },
+   "flags": [],
+   "document": {
+    "pages": 16,
+    "text_layer_pages": 16,
+    "ocr_pages": 0,
+    "empty_pages": 0,
+    "mean_ocr_conf": null,
+    "chars": 33294
+   }
+  }
+ ]
+}

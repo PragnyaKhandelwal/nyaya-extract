@@ -1,0 +1,117 @@
+{
+ "doc_id": "d21",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "criminal_misc_case",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "CRL.M.C. 1752/2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "CRL.M.C. 1752/2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "Anjali, Advs",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "Anjali, Advs"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE GOVT. OF NCT OF DELHI AND ANR",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE GOVT. OF NCT OF DELHI AND ANR"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-15",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "15.12.2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Sachin Datta Sachin"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "JUSTICE SACHIN DATTA SACHIN"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 1,
+    "quote": "plainant/respondent no.2) and PW-2 Kamla Arya (mother of the complainant), was dismissed. Digitally Signed By:UMANG Signing Dat"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 6,
+  "text_layer_pages": 6,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 10740
+ },
+ "pages": []
+}

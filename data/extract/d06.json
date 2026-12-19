@@ -1,0 +1,342 @@
+{
+ "doc_id": "d06",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 13533/2025",
+   "confidence": 0.71,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "F 2025 (Arising out of SLP (Crl.) No(s).13533 of 2025) G"
+   },
+   "alternatives": [
+    {
+     "value": "Criminal Appeal 1298/2023",
+     "page": 3,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "GOVIND MANDAVI",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.APPELLANT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "STATE OF CHATTISGARH",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.RESPONDENT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2025-12-08",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 35,
+    "quote": "NEW DELHI; DECEMBER 08, 2025"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Vikram Nath",
+    "Sandeep Mehta"
+   ],
+   "confidence": 0.88,
+   "method": "signature brackets",
+   "evidence": {
+    "page": 32,
+    "quote": "signature block: Vikram Nath, Sandeep Mehta"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 35,
+    "quote": "The appeal stands allowed accordingly"
+   },
+   "alternatives": [
+    {
+     "value": "disposed",
+     "page": 35,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 1399",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 1399"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 35,
+  "text_layer_pages": 35,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 43208
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 806,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 957,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 915,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 1495,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1096,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 960,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1049,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 1066,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 1221,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 1028,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 995,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 990,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 1031,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 1007,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 1073,
+   "ocr_conf": null
+  },
+  {
+   "num": 16,
+   "source": "text_layer",
+   "chars": 1144,
+   "ocr_conf": null
+  },
+  {
+   "num": 17,
+   "source": "text_layer",
+   "chars": 1180,
+   "ocr_conf": null
+  },
+  {
+   "num": 18,
+   "source": "text_layer",
+   "chars": 1239,
+   "ocr_conf": null
+  },
+  {
+   "num": 19,
+   "source": "text_layer",
+   "chars": 1801,
+   "ocr_conf": null
+  },
+  {
+   "num": 20,
+   "source": "text_layer",
+   "chars": 1856,
+   "ocr_conf": null
+  },
+  {
+   "num": 21,
+   "source": "text_layer",
+   "chars": 1657,
+   "ocr_conf": null
+  },
+  {
+   "num": 22,
+   "source": "text_layer",
+   "chars": 1693,
+   "ocr_conf": null
+  },
+  {
+   "num": 23,
+   "source": "text_layer",
+   "chars": 1769,
+   "ocr_conf": null
+  },
+  {
+   "num": 24,
+   "source": "text_layer",
+   "chars": 1860,
+   "ocr_conf": null
+  },
+  {
+   "num": 25,
+   "source": "text_layer",
+   "chars": 1701,
+   "ocr_conf": null
+  },
+  {
+   "num": 26,
+   "source": "text_layer",
+   "chars": 917,
+   "ocr_conf": null
+  },
+  {
+   "num": 27,
+   "source": "text_layer",
+   "chars": 1159,
+   "ocr_conf": null
+  },
+  {
+   "num": 28,
+   "source": "text_layer",
+   "chars": 1138,
+   "ocr_conf": null
+  },
+  {
+   "num": 29,
+   "source": "text_layer",
+   "chars": 1179,
+   "ocr_conf": null
+  },
+  {
+   "num": 30,
+   "source": "text_layer",
+   "chars": 1216,
+   "ocr_conf": null
+  },
+  {
+   "num": 31,
+   "source": "text_layer",
+   "chars": 1250,
+   "ocr_conf": null
+  },
+  {
+   "num": 32,
+   "source": "text_layer",
+   "chars": 1602,
+   "ocr_conf": null
+  },
+  {
+   "num": 33,
+   "source": "text_layer",
+   "chars": 1452,
+   "ocr_conf": null
+  },
+  {
+   "num": 34,
+   "source": "text_layer",
+   "chars": 1124,
+   "ocr_conf": null
+  },
+  {
+   "num": 35,
+   "source": "text_layer",
+   "chars": 582,
+   "ocr_conf": null
+  }
+ ]
+}

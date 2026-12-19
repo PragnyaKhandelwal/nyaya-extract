@@ -1,0 +1,172 @@
+{
+ "doc_id": "d20",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "bail_application",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "Bail Application 1748/2026",
+   "confidence": 1.0,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner BAIL APPLN. 1748/2026 Throug"
+   },
+   "alternatives": [
+    {
+     "value": "Bail Application 3360/2025",
+     "page": 2,
+     "note": "body"
+    },
+    {
+     "value": "SLP 7416/2026",
+     "page": 4,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "AASHU CHAUDHARY",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE OF NCT OF DELHI",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Respondent"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-07",
+   "confidence": 0.95,
+   "method": "decision date",
+   "evidence": {
+    "page": 1,
+    "quote": "Date of Decision: 07.12.2026"
+   },
+   "alternatives": [
+    {
+     "value": "2026-04-04",
+     "page": 2,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "CORAM block",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.87,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 6,
+    "quote": "The application is disposed of in the above terms"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 6,
+  "text_layer_pages": 6,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 11215
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 1516,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1988,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 1978,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 2546,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1793,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1394,
+   "ocr_conf": null
+  }
+ ]
+}

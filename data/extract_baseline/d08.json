@@ -1,0 +1,117 @@
+{
+ "doc_id": "d08",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "criminal_appeal",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "Criminal Appeal 5641/2024",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLATE JURISDICTION CRIMINAL APPEAL NO. 5641 OF 2024"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "APPELLANT",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLANT"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "STATE OF HARYANA",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "STATE OF HARYANA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2016-06-12",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 2,
+    "quote": "12.06.2016"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "J U D G M E N T J.K. Maheshwari"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 1,
+    "quote": "J U D G M E N T J.K. MAHESHWARI, J"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 22,
+    "quote": "iminal jurisprudence, as discussed hereinabove. Accordingly, the appeal stands allowed. The judgment of the High Court and als"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 1318",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 1318"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 23,
+  "text_layer_pages": 23,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 29556
+ },
+ "pages": []
+}

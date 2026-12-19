@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyaya Extract — court judgment field extraction, with the failures counted</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">§</span>
+    <div>
+      <h1>Nyaya Extract</h1>
+      <p class="sub">30 real Indian court judgments · field extraction · scored against hand-checked ground truth</p>
+    </div>
+  </div>
+  <div class="modes" id="modes">
+    <button data-mode="hardened" class="active">Hardened parser</button>
+    <button data-mode="baseline">Naive baseline</button>
+    <button data-mode="degraded">Same docs, degraded scans</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-view="overview" class="active">Overview</button>
+  <button data-view="silent">Silent failures</button>
+  <button data-view="documents">Documents</button>
+  <button data-view="upload">Try a document</button>
+</nav>
+
+<main>
+  <!-- OVERVIEW -->
+  <section id="view-overview" class="view active">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Where the parser is wrong, and how it fails</h2>
+        <p class="hint">Every field on every document is scored as correct, near, silently wrong (returned a plausible wrong value) or loudly missing (returned nothing).</p>
+        <div id="fieldbars"></div>
+      </div>
+      <div class="card">
+        <h2>Confidence vs. accuracy</h2>
+        <p class="hint">If confidence meant anything, the top bucket would be near 100%. Gaps here are what makes a wrong field invisible downstream.</p>
+        <table class="calib" id="calib"></table>
+        <h2 style="margin-top:22px">What this run is</h2>
+        <p class="hint" id="modeblurb"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SILENT FAILURES -->
+  <section id="view-silent" class="view">
+    <div class="card">
+      <h2>Fields that returned a plausible wrong answer</h2>
+      <p class="hint">An empty field is a bug report. A wrong field is a decision. Sorted by the confidence the parser attached to it.</p>
+      <table class="failures" id="failures"></table>
+    </div>
+  </section>
+
+  <!-- DOCUMENTS -->
+  <section id="view-documents" class="view">
+    <div class="docs">
+      <aside class="doclist" id="doclist"></aside>
+      <div class="docdetail" id="docdetail">
+        <p class="empty">Pick a document on the left.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPLOAD -->
+  <section id="view-upload" class="view">
+    <div class="card">
+      <h2>Run the extractor on a document of your own</h2>
+      <p class="hint">PDF only. If the PDF has no text layer, pages are rendered at 300 dpi and OCR'd with tesseract; the UI reports which pages went through OCR and the mean word confidence.</p>
+      <input type="file" id="file" accept="application/pdf">
+      <div id="uploadresult"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Ground truth: page-1 caption, case-number line, party block, operative paragraph and signature block read by hand for all 30 documents.</span>
+  <span id="sources"></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

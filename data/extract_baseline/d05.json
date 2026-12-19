@@ -1,0 +1,117 @@
+{
+ "doc_id": "d05",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 12895/2026",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "l Appeal No(s). /2026 @ SLP (C) No(s).12895/2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "\u2026..Appellant",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026..Appellant"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "ASHOK YADAV & ORS",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "ASHOK YADAV & ORS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-03-20",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 1,
+    "quote": "20.03.2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Manoj Misra Hon"
+   ],
+   "confidence": 0.9,
+   "method": "first judge name",
+   "evidence": {
+    "page": 24,
+    "quote": "JUSTICE MANOJ MISRA HON"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 4,
+    "quote": "missal of the intra court appeal, a review petition was filed, which came to be allowed by the impugned order holding that the"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2026 INSC 991",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 INSC 991"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 25,
+  "text_layer_pages": 25,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 25223
+ },
+ "pages": []
+}

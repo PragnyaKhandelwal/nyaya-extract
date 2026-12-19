@@ -1,0 +1,175 @@
+{
+ "doc_id": "d25",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "writ_petition_civil",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "W.P.(C) 17139/2026",
+   "confidence": 1.0,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "DLHC010556872026 + W.P.(C) 17139/2026, CM APP"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "PUNAM ANIL KUMAR DIXIT",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "INDIAN RAILWAY CATERING AND TOURISM CORPORATION LIMITED IRCTC",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Respondent"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-10",
+   "confidence": 0.95,
+   "method": "decision date",
+   "evidence": {
+    "page": 1,
+    "quote": "Date of decision: December 10, 2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Saurabh Banerjee"
+   ],
+   "confidence": 0.9,
+   "method": "CORAM block",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 8,
+    "quote": "Accordingly, the present petition along with the pending application(s), is dismissed in limine"
+   },
+   "alternatives": [
+    {
+     "value": "allowed",
+     "page": 6,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": "dismissed in limine"
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "outcome: dismissed in limine"
+ ],
+ "document": {
+  "pages": 8,
+  "text_layer_pages": 8,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 13734
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 1389,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1848,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 1915,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 1936,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1927,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1895,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1928,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 896,
+   "ocr_conf": null
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "doc_id": "d11",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 9446-9447/2025",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "F 2025 (Arising out of SLP (Crl.) No (s). 9446-9447 of 2025"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "NADEEM AHAMED \u2026.APPELLANT(S)",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "NADEEM AHAMED \u2026.APPELLANT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE OF",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE OF"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [],
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 23,
+    "quote": "from custody forthwith, if not wanted in any other case. 34. The appeals are allowed accordingly. 24 SLP (Crl.) No (s). 9"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 993",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 993"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 24,
+  "text_layer_pages": 24,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 29027
+ },
+ "pages": []
+}

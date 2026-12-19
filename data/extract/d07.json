@@ -1,0 +1,233 @@
+{
+ "doc_id": "d07",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 11287/2025",
+   "confidence": 0.71,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "/2025 (Arising out of SLP (CRL.) No. 11287/2025) K.P"
+   },
+   "alternatives": [
+    {
+     "value": "Criminal Appeal 860/2013",
+     "page": 4,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "K.P. Kirankumar @ Kiran",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.Appellant(s)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "State by Peenya Police",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.Respondent(s)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2025-12-19",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 15,
+    "quote": "NEW DELHI, DECEMBER 19, 2025"
+   },
+   "alternatives": [
+    {
+     "value": "2013-07-25",
+     "page": 4,
+     "note": "date of a judgment/order referred to in the body"
+    },
+    {
+     "value": "2025-02-05",
+     "page": 5,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Manoj Misra",
+    "Joymalya Bagchi"
+   ],
+   "confidence": 0.88,
+   "method": "signature brackets",
+   "evidence": {
+    "page": 12,
+    "quote": "signature block: Manoj Misra, Joymalya Bagchi"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 15,
+    "quote": "Therefore, we uphold the conviction and sentence awarded by the High Court and dismiss the appeal"
+   },
+   "alternatives": [
+    {
+     "value": "disposed",
+     "page": 15,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 1473",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 1473"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 15,
+  "text_layer_pages": 15,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 22744
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 1279,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1280,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 1577,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 1453,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1314,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1328,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1374,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 1969,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 1660,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 1503,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 1656,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 2471,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 1783,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 1703,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 394,
+   "ocr_conf": null
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "doc_id": "d09",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.9,
+  "method": "first court phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.9,
+   "method": "first court phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 11160-11161/2024",
+   "confidence": 0.9,
+   "method": "first case-number match",
+   "evidence": {
+    "page": 1,
+    "quote": "F 2025 (Arising out of SLP(Crl.) No(s). 11160-11161 of 2024"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "\u2026.APPELLANT(S)",
+   "confidence": 0.9,
+   "method": "last line before VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.APPELLANT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE OF KARNATAKA",
+   "confidence": 0.9,
+   "method": "first line after VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE OF KARNATAKA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2012-06-13",
+   "confidence": 0.9,
+   "method": "first date in document",
+   "evidence": {
+    "page": 19,
+    "quote": "13/06/2012"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [],
+   "confidence": 0.0,
+   "method": "baseline",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.9,
+   "method": "first outcome keyword",
+   "evidence": {
+    "page": 2,
+    "quote": "sions Court & Special Court, Bengaluru4. By the impugned order, the High Court allowed the revision petition filed by the Sta"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 1356",
+   "confidence": 0.9,
+   "method": "first citation string",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 1356"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 38,
+  "text_layer_pages": 38,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 41054
+ },
+ "pages": []
+}

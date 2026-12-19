@@ -1,0 +1,281 @@
+{
+ "doc_id": "d11",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 9446-9447/2025",
+   "confidence": 0.71,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "F 2025 (Arising out of SLP (Crl.) No (s). 9446-9447 of 2025) N"
+   },
+   "alternatives": [
+    {
+     "value": "Criminal Appeal 325/2021",
+     "page": 7,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "NADEEM AHAMED",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "NADEEM AHAMED \u2026.APPELLANT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE OF WEST BENGAL",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "WEST BENGAL \u2026.RESPONDENT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2025-08-05",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 24,
+    "quote": "NEW DELHI; AUGUST 05, 2025"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Aravind Kumar",
+    "Sandeep Mehta"
+   ],
+   "confidence": 0.88,
+   "method": "signature brackets",
+   "evidence": {
+    "page": 21,
+    "quote": "signature block: Aravind Kumar, Sandeep Mehta"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 23,
+    "quote": "The appeals are allowed accordingly"
+   },
+   "alternatives": [
+    {
+     "value": "disposed",
+     "page": 24,
+     "note": "weaker candidate sentence"
+    },
+    {
+     "value": "quashed",
+     "page": 23,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 993",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 993"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 24,
+  "text_layer_pages": 24,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 29027
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 949,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1050,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 1211,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 1155,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1217,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1078,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1057,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 1037,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 1099,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 1299,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 1230,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 1717,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 1254,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 1224,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 1307,
+   "ocr_conf": null
+  },
+  {
+   "num": 16,
+   "source": "text_layer",
+   "chars": 1167,
+   "ocr_conf": null
+  },
+  {
+   "num": 17,
+   "source": "text_layer",
+   "chars": 1329,
+   "ocr_conf": null
+  },
+  {
+   "num": 18,
+   "source": "text_layer",
+   "chars": 1328,
+   "ocr_conf": null
+  },
+  {
+   "num": 19,
+   "source": "text_layer",
+   "chars": 1300,
+   "ocr_conf": null
+  },
+  {
+   "num": 20,
+   "source": "text_layer",
+   "chars": 1270,
+   "ocr_conf": null
+  },
+  {
+   "num": 21,
+   "source": "text_layer",
+   "chars": 1901,
+   "ocr_conf": null
+  },
+  {
+   "num": 22,
+   "source": "text_layer",
+   "chars": 1422,
+   "ocr_conf": null
+  },
+  {
+   "num": 23,
+   "source": "text_layer",
+   "chars": 1164,
+   "ocr_conf": null
+  },
+  {
+   "num": 24,
+   "source": "text_layer",
+   "chars": 262,
+   "ocr_conf": null
+  }
+ ]
+}

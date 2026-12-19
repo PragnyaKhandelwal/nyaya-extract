@@ -1,0 +1,454 @@
+{
+ "d01": {
+  "court": "supreme_court",
+  "case_number": "Civil Appeal No. 13542 of 2026",
+  "case_type": "civil_appeal",
+  "petitioner": "Sunil Kumar (totally disable, rep. by wife)",
+  "respondent": "IFFCO Tokio General Insurance Company Ltd.",
+  "judgment_date": "2026-10-15",
+  "bench": [
+   "S.V.N. Bhatti",
+   "N.V. Anjaria"
+  ],
+  "outcome": "allowed",
+  "citation": "2026 INSC 1145",
+  "note": "two connected appeals; second is Civil Appeal 13543/2026",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d02": {
+  "court": "supreme_court",
+  "case_number": "Criminal Appeal Nos. 429-430 of 2020",
+  "case_type": "criminal_appeal",
+  "petitioner": "Waris",
+  "respondent": "The State of Madhya Pradesh",
+  "judgment_date": "2026-09-24",
+  "bench": [
+   "Vikram Nath",
+   "Sandeep Mehta",
+   "Vijay Bishnoi"
+  ],
+  "outcome": "disposed",
+  "citation": "2026 INSC 1050",
+  "note": "conviction upheld, sentence reduced; appeals 'disposed of'",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d03": {
+  "court": "supreme_court",
+  "case_number": "M.A. Nos. 2553-2554 of 2026",
+  "case_type": "misc_application",
+  "petitioner": "Just Rights for Children Alliance & Anr.",
+  "respondent": "S. Harish & Ors.",
+  "judgment_date": "2026-10-15",
+  "bench": [
+   "J.B. Pardiwala",
+   "K.V. Chandran"
+  ],
+  "outcome": "other",
+  "citation": "2026 INSC 1149",
+  "note": "interim directions; matter posted to 10.12.2026, no final disposal",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d04": {
+  "court": "supreme_court",
+  "case_number": "SLP (C) No. 15605 of 2026",
+  "case_type": "slp",
+  "petitioner": "Vijay Ghanshyam Gadiya",
+  "respondent": "Union of India & Anr.",
+  "judgment_date": "2026-09-02",
+  "bench": [
+   "Dipankar Datta",
+   "Sheel Nagu"
+  ],
+  "outcome": "allowed",
+  "citation": "2026 INSC 947",
+  "note": "civil appeal itself is unnumbered ('CIVIL APPEAL NO. OF 2026'); the SLP is the only case number on the document",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d05": {
+  "court": "supreme_court",
+  "case_number": "SLP (C) No. 12895 of 2026",
+  "case_type": "slp",
+  "petitioner": "Uttar Pradesh Subordinate Service Selection Commission",
+  "respondent": "Ashok Yadav & Ors.",
+  "judgment_date": "2026-09-09",
+  "bench": [
+   "Manoj Misra",
+   "Vijay Bishnoi"
+  ],
+  "outcome": "allowed",
+  "citation": "2026 INSC 991",
+  "note": "civil appeal unnumbered; signed order says 'appeal is allowed'",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d06": {
+  "court": "supreme_court",
+  "case_number": "SLP (Crl.) No. 13533 of 2025",
+  "case_type": "slp",
+  "petitioner": "Govind Mandavi",
+  "respondent": "State of Chhattisgarh",
+  "judgment_date": "2025-12-08",
+  "bench": [
+   "Vikram Nath",
+   "Sandeep Mehta"
+  ],
+  "outcome": "allowed",
+  "citation": "2025 INSC 1399",
+  "note": "criminal appeal unnumbered; appellant acquitted",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d07": {
+  "court": "supreme_court",
+  "case_number": "SLP (CRL.) No. 11287 of 2025",
+  "case_type": "slp",
+  "petitioner": "K.P. Kirankumar @ Kiran",
+  "respondent": "State by Peenya Police",
+  "judgment_date": "2025-12-19",
+  "bench": [
+   "Manoj Misra",
+   "Joymalya Bagchi"
+  ],
+  "outcome": "dismissed",
+  "citation": "2025 INSC 1473",
+  "note": "criminal appeal unnumbered; 'dismiss the appeal'",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d08": {
+  "court": "supreme_court",
+  "case_number": "Criminal Appeal No. 5641 of 2024",
+  "case_type": "criminal_appeal",
+  "petitioner": "Govind",
+  "respondent": "State of Haryana",
+  "judgment_date": "2025-11-14",
+  "bench": [
+   "J.K. Maheshwari",
+   "Vijay Bishnoi"
+  ],
+  "outcome": "allowed",
+  "citation": "2025 INSC 1318",
+  "note": "conviction set aside, appellant acquitted",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d09": {
+  "court": "supreme_court",
+  "case_number": "SLP (Crl.) No. 11160-11161 of 2024",
+  "case_type": "slp",
+  "petitioner": "T. Manjunath",
+  "respondent": "The State of Karnataka",
+  "judgment_date": "2025-11-10",
+  "bench": [
+   "Vikram Nath",
+   "Sandeep Mehta"
+  ],
+  "outcome": "disposed",
+  "citation": "2025 INSC 1356",
+  "note": "criminal appeal unnumbered; remitted to trial court, appeals disposed of",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d10": {
+  "court": "supreme_court",
+  "case_number": "Criminal Appeal Nos. 3528-3534 of 2025",
+  "case_type": "criminal_appeal",
+  "petitioner": "State of Karnataka",
+  "respondent": "Sri Darshan etc.",
+  "judgment_date": "2025-08-14",
+  "bench": [
+   "J.B. Pardiwala"
+  ],
+  "outcome": "allowed",
+  "citation": "2025 INSC 979",
+  "note": "bail orders set aside; 'all these appeals are allowed'",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d11": {
+  "court": "supreme_court",
+  "case_number": "SLP (Crl.) No. 9446-9447 of 2025",
+  "case_type": "slp",
+  "petitioner": "Nadeem Ahamed",
+  "respondent": "The State of West Bengal",
+  "judgment_date": "2025-08-05",
+  "bench": [
+   "Aravind Kumar",
+   "Sandeep Mehta"
+  ],
+  "outcome": "allowed",
+  "citation": "2025 INSC 993",
+  "note": "criminal appeal unnumbered; impugned judgments quashed, appeals allowed",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d12": {
+  "court": "supreme_court",
+  "case_number": "Criminal Appeal Nos. 3189-3190 of 2023",
+  "case_type": "criminal_appeal",
+  "petitioner": "Renuka Prasad",
+  "respondent": "The State represented by Assistant Superintendent of Police",
+  "judgment_date": "2025-05-09",
+  "bench": [
+   "Sudhanshu Dhulia",
+   "K. Vinod Chandran"
+  ],
+  "outcome": "allowed",
+  "citation": "2025 INSC 657",
+  "note": "connected appeals 3399/2024 and 85-86/2024 also listed",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d13": {
+  "court": "delhi_high_court",
+  "case_number": "ARB.P. 2136/2025",
+  "case_type": "arbitration_petition",
+  "petitioner": "Kotak Mahindra Prime Limited",
+  "respondent": "Premchand Sharma",
+  "judgment_date": "2026-12-01",
+  "bench": [
+   "Om Prakash Shukla"
+  ],
+  "outcome": "dismissed",
+  "citation": null,
+  "note": "dismissed as withdrawn",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d14": {
+  "court": "delhi_high_court",
+  "case_number": "OMP (ENF.) (COMM.) 248/2025",
+  "case_type": "commercial_execution",
+  "petitioner": "Samsung C and T Corporation",
+  "respondent": "The State Trading Corporation of India Ltd",
+  "judgment_date": "2026-12-01",
+  "bench": [
+   "Om Prakash Shukla"
+  ],
+  "outcome": "dismissed",
+  "citation": null,
+  "note": "decree holder / judgment debtor caption; dismissed as withdrawn",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d15": {
+  "court": "delhi_high_court",
+  "case_number": "OMP (ENF.) (COMM.) 201/2022",
+  "case_type": "commercial_execution",
+  "petitioner": "DIC-NCC(JV)",
+  "respondent": "National Highways Authority of India",
+  "judgment_date": "2026-12-02",
+  "bench": [
+   "Om Prakash Shukla"
+  ],
+  "outcome": "dismissed",
+  "citation": null,
+  "note": "dismissed as withdrawn",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d16": {
+  "court": "delhi_high_court",
+  "case_number": "O.M.P. (COMM) 83/2020",
+  "case_type": "commercial_original_petition",
+  "petitioner": "Pride Shipping Limited",
+  "respondent": "MMTC Limited & Another",
+  "judgment_date": "2026-12-04",
+  "bench": [
+   "Om Prakash Shukla"
+  ],
+  "outcome": "dismissed",
+  "citation": null,
+  "note": "dismissed for want of prosecution",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d17": {
+  "court": "delhi_high_court",
+  "case_number": "O.M.P.(I) (COMM.) 433/2026",
+  "case_type": "commercial_original_petition",
+  "petitioner": "Axis Finance Limited",
+  "respondent": "Dankuni Medical Educational Trust & Ors.",
+  "judgment_date": "2026-12-01",
+  "bench": [
+   "Om Prakash Shukla"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d18": {
+  "court": "delhi_high_court",
+  "case_number": "W.P.(CRL) 3864/2026",
+  "case_type": "writ_petition_criminal",
+  "petitioner": "Vedwati",
+  "respondent": "State (Govt. of NCT of Delhi) & Ors.",
+  "judgment_date": "2026-12-15",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d19": {
+  "court": "delhi_high_court",
+  "case_number": "CRL.M.C. 8926/2026",
+  "case_type": "criminal_misc_case",
+  "petitioner": "Kashmir Singh & Ors.",
+  "respondent": "State NCT of Delhi",
+  "judgment_date": "2026-12-15",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "allowed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand",
+  "note": "paragraph 7 allows the petition and sets aside the impugned order; paragraph 9 records pending applications as disposed of"
+ },
+ "d20": {
+  "court": "delhi_high_court",
+  "case_number": "BAIL APPLN. 1748/2026",
+  "case_type": "bail_application",
+  "petitioner": "Aashu Chaudhary",
+  "respondent": "The State of NCT of Delhi",
+  "judgment_date": "2026-12-07",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d21": {
+  "court": "delhi_high_court",
+  "case_number": "CRL.M.C. 1752/2026",
+  "case_type": "criminal_misc_case",
+  "petitioner": "Rishi Dev @ Santosh",
+  "respondent": "The State Govt. of NCT of Delhi and Anr.",
+  "judgment_date": "2026-12-15",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d22": {
+  "court": "delhi_high_court",
+  "case_number": "CRL.A. 963/2026",
+  "case_type": "criminal_appeal",
+  "petitioner": "Akshay",
+  "respondent": "State NCT of Delhi",
+  "judgment_date": "2026-12-08",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "note": "suspension of sentence application disposed of",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d23": {
+  "court": "delhi_high_court",
+  "case_number": "BAIL APPLN. 5181/2026",
+  "case_type": "bail_application",
+  "petitioner": "Ayush",
+  "respondent": "State Govt. of NCT of Delhi",
+  "judgment_date": "2026-12-07",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d24": {
+  "court": "delhi_high_court",
+  "case_number": "CRL.A. 673/2026",
+  "case_type": "criminal_appeal",
+  "petitioner": "Mohd. Fareed @ Saif",
+  "respondent": "State (Govt. of NCT of Delhi)",
+  "judgment_date": "2026-12-16",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d25": {
+  "court": "delhi_high_court",
+  "case_number": "W.P.(C) 17139/2026",
+  "case_type": "writ_petition_civil",
+  "petitioner": "Punam Anil Kumar Dixit",
+  "respondent": "Indian Railway Catering and Tourism Corporation Limited (IRCTC)",
+  "judgment_date": "2026-12-10",
+  "bench": [
+   "Saurabh Banerjee"
+  ],
+  "outcome": "dismissed",
+  "citation": null,
+  "note": "dismissed in limine; digital-signature date is 16.12.2026, after the decision date",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d26": {
+  "court": "delhi_high_court",
+  "case_number": "BAIL APPLN. 4211/2026",
+  "case_type": "bail_application",
+  "petitioner": "Ranjeet Kumar Mehta",
+  "respondent": "The State Govt of NCT of Delhi",
+  "judgment_date": "2026-12-07",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d27": {
+  "court": "delhi_high_court",
+  "case_number": "BAIL APPLN. 4212/2026",
+  "case_type": "bail_application",
+  "petitioner": "Kuzbayeva Maral @ Maral @ Mehriban",
+  "respondent": "State NCT of Delhi",
+  "judgment_date": "2026-12-07",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d28": {
+  "court": "delhi_high_court",
+  "case_number": "BAIL APPLN. 3198/2026",
+  "case_type": "bail_application",
+  "petitioner": "Arun Lama",
+  "respondent": "State",
+  "judgment_date": "2026-12-07",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d29": {
+  "court": "delhi_high_court",
+  "case_number": "W.P.(CRL) 3783/2026",
+  "case_type": "writ_petition_criminal",
+  "petitioner": "Sukash Chandrashekhar @ Sukesh",
+  "respondent": "Union of India",
+  "judgment_date": "2026-12-15",
+  "bench": [
+   "Sachin Datta"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ },
+ "d30": {
+  "court": "delhi_high_court",
+  "case_number": "CM(M) 2236/2026",
+  "case_type": "civil_misc_main",
+  "petitioner": "Harpreet Singh & Anr.",
+  "respondent": "Sarabjit Kaur",
+  "judgment_date": "2026-11-19",
+  "bench": [
+   "Ajay Digpaul"
+  ],
+  "outcome": "disposed",
+  "citation": null,
+  "note": "reserved 04.11.2026, decided 19.11.2026; also carries an uploading date",
+  "checked": "page-1 caption, case-number line, party block, operative paragraph and signature block read by hand"
+ }
+}

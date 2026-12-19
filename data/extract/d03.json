@@ -1,0 +1,961 @@
+{
+ "doc_id": "d03",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "misc_application",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "M.A. 2553-2554/2026",
+   "confidence": 0.81,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "APPELLATE JURISDICTION M.A. NOS. 2553-2554 OF 2026 In Cr"
+   },
+   "alternatives": [
+    {
+     "value": "Criminal Appeal 2161-2162/2024",
+     "page": 1,
+     "note": "title block"
+    }
+   ],
+   "note": "two candidates scored within 0.12: M.A. 2553-2554/2026 vs Criminal Appeal 2161-2162/2024"
+  },
+  "petitioner": {
+   "value": "JUST RIGHTS FOR CHILDREN ALLIANCE",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "JUST RIGHTS FOR CHILDREN ALLIANCE & ANR. \u2026APPLICANTS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "S. HARISH",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "S. HARISH & ORS. \u2026RESPONDENTS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-10-15",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 137,
+    "quote": "October 15, 2026"
+   },
+   "alternatives": [
+    {
+     "value": "2026-08-14",
+     "page": 4,
+     "note": "date of a judgment/order referred to in the body"
+    },
+    {
+     "value": "2024-09-23",
+     "page": 4,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "J.B. Pardiwala",
+    "K.V. Chandran"
+   ],
+   "confidence": 0.88,
+   "method": "signature brackets",
+   "evidence": {
+    "page": 133,
+    "quote": "signature block: J.B. Pardiwala, K.V. Chandran"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.72,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 132,
+    "quote": "No report or complaint of CSEAM ought to be disposed without the same having been reviewed by a trained grievance officer"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2026 INSC 1149",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 INSC 1149"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "case_number: two candidates scored within 0.12: M.A. 2553-2554/2026 vs Criminal Appeal 2161-2162/2024"
+ ],
+ "document": {
+  "pages": 137,
+  "text_layer_pages": 137,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 184211
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 462,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 2568,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 1054,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 1007,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 1731,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 2123,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1112,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 1307,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 1053,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 1195,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 1254,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 1241,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 1357,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 2421,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 1636,
+   "ocr_conf": null
+  },
+  {
+   "num": 16,
+   "source": "text_layer",
+   "chars": 1893,
+   "ocr_conf": null
+  },
+  {
+   "num": 17,
+   "source": "text_layer",
+   "chars": 1835,
+   "ocr_conf": null
+  },
+  {
+   "num": 18,
+   "source": "text_layer",
+   "chars": 1272,
+   "ocr_conf": null
+  },
+  {
+   "num": 19,
+   "source": "text_layer",
+   "chars": 1260,
+   "ocr_conf": null
+  },
+  {
+   "num": 20,
+   "source": "text_layer",
+   "chars": 1275,
+   "ocr_conf": null
+  },
+  {
+   "num": 21,
+   "source": "text_layer",
+   "chars": 1274,
+   "ocr_conf": null
+  },
+  {
+   "num": 22,
+   "source": "text_layer",
+   "chars": 1313,
+   "ocr_conf": null
+  },
+  {
+   "num": 23,
+   "source": "text_layer",
+   "chars": 1400,
+   "ocr_conf": null
+  },
+  {
+   "num": 24,
+   "source": "text_layer",
+   "chars": 1367,
+   "ocr_conf": null
+  },
+  {
+   "num": 25,
+   "source": "text_layer",
+   "chars": 1236,
+   "ocr_conf": null
+  },
+  {
+   "num": 26,
+   "source": "text_layer",
+   "chars": 1159,
+   "ocr_conf": null
+  },
+  {
+   "num": 27,
+   "source": "text_layer",
+   "chars": 1340,
+   "ocr_conf": null
+  },
+  {
+   "num": 28,
+   "source": "text_layer",
+   "chars": 1086,
+   "ocr_conf": null
+  },
+  {
+   "num": 29,
+   "source": "text_layer",
+   "chars": 1181,
+   "ocr_conf": null
+  },
+  {
+   "num": 30,
+   "source": "text_layer",
+   "chars": 1209,
+   "ocr_conf": null
+  },
+  {
+   "num": 31,
+   "source": "text_layer",
+   "chars": 1272,
+   "ocr_conf": null
+  },
+  {
+   "num": 32,
+   "source": "text_layer",
+   "chars": 1288,
+   "ocr_conf": null
+  },
+  {
+   "num": 33,
+   "source": "text_layer",
+   "chars": 1137,
+   "ocr_conf": null
+  },
+  {
+   "num": 34,
+   "source": "text_layer",
+   "chars": 1193,
+   "ocr_conf": null
+  },
+  {
+   "num": 35,
+   "source": "text_layer",
+   "chars": 1182,
+   "ocr_conf": null
+  },
+  {
+   "num": 36,
+   "source": "text_layer",
+   "chars": 1306,
+   "ocr_conf": null
+  },
+  {
+   "num": 37,
+   "source": "text_layer",
+   "chars": 1238,
+   "ocr_conf": null
+  },
+  {
+   "num": 38,
+   "source": "text_layer",
+   "chars": 1081,
+   "ocr_conf": null
+  },
+  {
+   "num": 39,
+   "source": "text_layer",
+   "chars": 2072,
+   "ocr_conf": null
+  },
+  {
+   "num": 40,
+   "source": "text_layer",
+   "chars": 2443,
+   "ocr_conf": null
+  },
+  {
+   "num": 41,
+   "source": "text_layer",
+   "chars": 1851,
+   "ocr_conf": null
+  },
+  {
+   "num": 42,
+   "source": "text_layer",
+   "chars": 2082,
+   "ocr_conf": null
+  },
+  {
+   "num": 43,
+   "source": "text_layer",
+   "chars": 1462,
+   "ocr_conf": null
+  },
+  {
+   "num": 44,
+   "source": "text_layer",
+   "chars": 1127,
+   "ocr_conf": null
+  },
+  {
+   "num": 45,
+   "source": "text_layer",
+   "chars": 1169,
+   "ocr_conf": null
+  },
+  {
+   "num": 46,
+   "source": "text_layer",
+   "chars": 994,
+   "ocr_conf": null
+  },
+  {
+   "num": 47,
+   "source": "text_layer",
+   "chars": 1207,
+   "ocr_conf": null
+  },
+  {
+   "num": 48,
+   "source": "text_layer",
+   "chars": 990,
+   "ocr_conf": null
+  },
+  {
+   "num": 49,
+   "source": "text_layer",
+   "chars": 1043,
+   "ocr_conf": null
+  },
+  {
+   "num": 50,
+   "source": "text_layer",
+   "chars": 1159,
+   "ocr_conf": null
+  },
+  {
+   "num": 51,
+   "source": "text_layer",
+   "chars": 1291,
+   "ocr_conf": null
+  },
+  {
+   "num": 52,
+   "source": "text_layer",
+   "chars": 1224,
+   "ocr_conf": null
+  },
+  {
+   "num": 53,
+   "source": "text_layer",
+   "chars": 1192,
+   "ocr_conf": null
+  },
+  {
+   "num": 54,
+   "source": "text_layer",
+   "chars": 1185,
+   "ocr_conf": null
+  },
+  {
+   "num": 55,
+   "source": "text_layer",
+   "chars": 1421,
+   "ocr_conf": null
+  },
+  {
+   "num": 56,
+   "source": "text_layer",
+   "chars": 1818,
+   "ocr_conf": null
+  },
+  {
+   "num": 57,
+   "source": "text_layer",
+   "chars": 1485,
+   "ocr_conf": null
+  },
+  {
+   "num": 58,
+   "source": "text_layer",
+   "chars": 1796,
+   "ocr_conf": null
+  },
+  {
+   "num": 59,
+   "source": "text_layer",
+   "chars": 1060,
+   "ocr_conf": null
+  },
+  {
+   "num": 60,
+   "source": "text_layer",
+   "chars": 1236,
+   "ocr_conf": null
+  },
+  {
+   "num": 61,
+   "source": "text_layer",
+   "chars": 1808,
+   "ocr_conf": null
+  },
+  {
+   "num": 62,
+   "source": "text_layer",
+   "chars": 1467,
+   "ocr_conf": null
+  },
+  {
+   "num": 63,
+   "source": "text_layer",
+   "chars": 1218,
+   "ocr_conf": null
+  },
+  {
+   "num": 64,
+   "source": "text_layer",
+   "chars": 1280,
+   "ocr_conf": null
+  },
+  {
+   "num": 65,
+   "source": "text_layer",
+   "chars": 1269,
+   "ocr_conf": null
+  },
+  {
+   "num": 66,
+   "source": "text_layer",
+   "chars": 1134,
+   "ocr_conf": null
+  },
+  {
+   "num": 67,
+   "source": "text_layer",
+   "chars": 1144,
+   "ocr_conf": null
+  },
+  {
+   "num": 68,
+   "source": "text_layer",
+   "chars": 1361,
+   "ocr_conf": null
+  },
+  {
+   "num": 69,
+   "source": "text_layer",
+   "chars": 1278,
+   "ocr_conf": null
+  },
+  {
+   "num": 70,
+   "source": "text_layer",
+   "chars": 1279,
+   "ocr_conf": null
+  },
+  {
+   "num": 71,
+   "source": "text_layer",
+   "chars": 1129,
+   "ocr_conf": null
+  },
+  {
+   "num": 72,
+   "source": "text_layer",
+   "chars": 1170,
+   "ocr_conf": null
+  },
+  {
+   "num": 73,
+   "source": "text_layer",
+   "chars": 1238,
+   "ocr_conf": null
+  },
+  {
+   "num": 74,
+   "source": "text_layer",
+   "chars": 1106,
+   "ocr_conf": null
+  },
+  {
+   "num": 75,
+   "source": "text_layer",
+   "chars": 1160,
+   "ocr_conf": null
+  },
+  {
+   "num": 76,
+   "source": "text_layer",
+   "chars": 1280,
+   "ocr_conf": null
+  },
+  {
+   "num": 77,
+   "source": "text_layer",
+   "chars": 1862,
+   "ocr_conf": null
+  },
+  {
+   "num": 78,
+   "source": "text_layer",
+   "chars": 1174,
+   "ocr_conf": null
+  },
+  {
+   "num": 79,
+   "source": "text_layer",
+   "chars": 1219,
+   "ocr_conf": null
+  },
+  {
+   "num": 80,
+   "source": "text_layer",
+   "chars": 1203,
+   "ocr_conf": null
+  },
+  {
+   "num": 81,
+   "source": "text_layer",
+   "chars": 1259,
+   "ocr_conf": null
+  },
+  {
+   "num": 82,
+   "source": "text_layer",
+   "chars": 1343,
+   "ocr_conf": null
+  },
+  {
+   "num": 83,
+   "source": "text_layer",
+   "chars": 1113,
+   "ocr_conf": null
+  },
+  {
+   "num": 84,
+   "source": "text_layer",
+   "chars": 1214,
+   "ocr_conf": null
+  },
+  {
+   "num": 85,
+   "source": "text_layer",
+   "chars": 1205,
+   "ocr_conf": null
+  },
+  {
+   "num": 86,
+   "source": "text_layer",
+   "chars": 1242,
+   "ocr_conf": null
+  },
+  {
+   "num": 87,
+   "source": "text_layer",
+   "chars": 1232,
+   "ocr_conf": null
+  },
+  {
+   "num": 88,
+   "source": "text_layer",
+   "chars": 1135,
+   "ocr_conf": null
+  },
+  {
+   "num": 89,
+   "source": "text_layer",
+   "chars": 1221,
+   "ocr_conf": null
+  },
+  {
+   "num": 90,
+   "source": "text_layer",
+   "chars": 1342,
+   "ocr_conf": null
+  },
+  {
+   "num": 91,
+   "source": "text_layer",
+   "chars": 1216,
+   "ocr_conf": null
+  },
+  {
+   "num": 92,
+   "source": "text_layer",
+   "chars": 1285,
+   "ocr_conf": null
+  },
+  {
+   "num": 93,
+   "source": "text_layer",
+   "chars": 1192,
+   "ocr_conf": null
+  },
+  {
+   "num": 94,
+   "source": "text_layer",
+   "chars": 1285,
+   "ocr_conf": null
+  },
+  {
+   "num": 95,
+   "source": "text_layer",
+   "chars": 1725,
+   "ocr_conf": null
+  },
+  {
+   "num": 96,
+   "source": "text_layer",
+   "chars": 1547,
+   "ocr_conf": null
+  },
+  {
+   "num": 97,
+   "source": "text_layer",
+   "chars": 1184,
+   "ocr_conf": null
+  },
+  {
+   "num": 98,
+   "source": "text_layer",
+   "chars": 1296,
+   "ocr_conf": null
+  },
+  {
+   "num": 99,
+   "source": "text_layer",
+   "chars": 1220,
+   "ocr_conf": null
+  },
+  {
+   "num": 100,
+   "source": "text_layer",
+   "chars": 1213,
+   "ocr_conf": null
+  },
+  {
+   "num": 101,
+   "source": "text_layer",
+   "chars": 1307,
+   "ocr_conf": null
+  },
+  {
+   "num": 102,
+   "source": "text_layer",
+   "chars": 1271,
+   "ocr_conf": null
+  },
+  {
+   "num": 103,
+   "source": "text_layer",
+   "chars": 1368,
+   "ocr_conf": null
+  },
+  {
+   "num": 104,
+   "source": "text_layer",
+   "chars": 1406,
+   "ocr_conf": null
+  },
+  {
+   "num": 105,
+   "source": "text_layer",
+   "chars": 2358,
+   "ocr_conf": null
+  },
+  {
+   "num": 106,
+   "source": "text_layer",
+   "chars": 1217,
+   "ocr_conf": null
+  },
+  {
+   "num": 107,
+   "source": "text_layer",
+   "chars": 1299,
+   "ocr_conf": null
+  },
+  {
+   "num": 108,
+   "source": "text_layer",
+   "chars": 1253,
+   "ocr_conf": null
+  },
+  {
+   "num": 109,
+   "source": "text_layer",
+   "chars": 1313,
+   "ocr_conf": null
+  },
+  {
+   "num": 110,
+   "source": "text_layer",
+   "chars": 1327,
+   "ocr_conf": null
+  },
+  {
+   "num": 111,
+   "source": "text_layer",
+   "chars": 1840,
+   "ocr_conf": null
+  },
+  {
+   "num": 112,
+   "source": "text_layer",
+   "chars": 2200,
+   "ocr_conf": null
+  },
+  {
+   "num": 113,
+   "source": "text_layer",
+   "chars": 2062,
+   "ocr_conf": null
+  },
+  {
+   "num": 114,
+   "source": "text_layer",
+   "chars": 1782,
+   "ocr_conf": null
+  },
+  {
+   "num": 115,
+   "source": "text_layer",
+   "chars": 2104,
+   "ocr_conf": null
+  },
+  {
+   "num": 116,
+   "source": "text_layer",
+   "chars": 1327,
+   "ocr_conf": null
+  },
+  {
+   "num": 117,
+   "source": "text_layer",
+   "chars": 1345,
+   "ocr_conf": null
+  },
+  {
+   "num": 118,
+   "source": "text_layer",
+   "chars": 1271,
+   "ocr_conf": null
+  },
+  {
+   "num": 119,
+   "source": "text_layer",
+   "chars": 1281,
+   "ocr_conf": null
+  },
+  {
+   "num": 120,
+   "source": "text_layer",
+   "chars": 1275,
+   "ocr_conf": null
+  },
+  {
+   "num": 121,
+   "source": "text_layer",
+   "chars": 1266,
+   "ocr_conf": null
+  },
+  {
+   "num": 122,
+   "source": "text_layer",
+   "chars": 1267,
+   "ocr_conf": null
+  },
+  {
+   "num": 123,
+   "source": "text_layer",
+   "chars": 1100,
+   "ocr_conf": null
+  },
+  {
+   "num": 124,
+   "source": "text_layer",
+   "chars": 1191,
+   "ocr_conf": null
+  },
+  {
+   "num": 125,
+   "source": "text_layer",
+   "chars": 1219,
+   "ocr_conf": null
+  },
+  {
+   "num": 126,
+   "source": "text_layer",
+   "chars": 1298,
+   "ocr_conf": null
+  },
+  {
+   "num": 127,
+   "source": "text_layer",
+   "chars": 1153,
+   "ocr_conf": null
+  },
+  {
+   "num": 128,
+   "source": "text_layer",
+   "chars": 1210,
+   "ocr_conf": null
+  },
+  {
+   "num": 129,
+   "source": "text_layer",
+   "chars": 1263,
+   "ocr_conf": null
+  },
+  {
+   "num": 130,
+   "source": "text_layer",
+   "chars": 1149,
+   "ocr_conf": null
+  },
+  {
+   "num": 131,
+   "source": "text_layer",
+   "chars": 1236,
+   "ocr_conf": null
+  },
+  {
+   "num": 132,
+   "source": "text_layer",
+   "chars": 1131,
+   "ocr_conf": null
+  },
+  {
+   "num": 133,
+   "source": "text_layer",
+   "chars": 1290,
+   "ocr_conf": null
+  },
+  {
+   "num": 134,
+   "source": "text_layer",
+   "chars": 1125,
+   "ocr_conf": null
+  },
+  {
+   "num": 135,
+   "source": "text_layer",
+   "chars": 1258,
+   "ocr_conf": null
+  },
+  {
+   "num": 136,
+   "source": "text_layer",
+   "chars": 1209,
+   "ocr_conf": null
+  },
+  {
+   "num": 137,
+   "source": "text_layer",
+   "chars": 367,
+   "ocr_conf": null
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "doc_id": "d09",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 11160-11161/2024",
+   "confidence": 0.71,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "F 2025 (Arising out of SLP(Crl.) No(s). 11160-11161 of 2024) T"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "T. MANJUNATH",
+   "confidence": 0.62,
+   "method": "position relative to VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "\u2026.APPELLANT(S)"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE OF KARNATAKA",
+   "confidence": 0.62,
+   "method": "position relative to VERSUS",
+   "evidence": {
+    "page": 1,
+    "quote": "THE STATE OF KARNATAKA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2025-11-10",
+   "confidence": 0.82,
+   "method": "signature date",
+   "evidence": {
+    "page": 38,
+    "quote": "NEW DELHI; NOVEMBER 10, 2025"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Vikram Nath",
+    "Sandeep Mehta"
+   ],
+   "confidence": 0.88,
+   "method": "signature brackets",
+   "evidence": {
+    "page": 33,
+    "quote": "signature block: Vikram Nath, Sandeep Mehta"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 37,
+    "quote": "The appeals are disposed of in these terms"
+   },
+   "alternatives": [
+    {
+     "value": "remanded",
+     "page": 37,
+     "note": "weaker candidate sentence"
+    },
+    {
+     "value": "dismissed",
+     "page": 31,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2025 INSC 1356",
+   "confidence": 0.95,
+   "method": "neutral citation on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "2025 INSC 1356"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [],
+ "document": {
+  "pages": 38,
+  "text_layer_pages": 38,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 41054
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 790,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 957,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 842,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 898,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 677,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 1175,
+   "ocr_conf": null
+  },
+  {
+   "num": 7,
+   "source": "text_layer",
+   "chars": 1603,
+   "ocr_conf": null
+  },
+  {
+   "num": 8,
+   "source": "text_layer",
+   "chars": 852,
+   "ocr_conf": null
+  },
+  {
+   "num": 9,
+   "source": "text_layer",
+   "chars": 903,
+   "ocr_conf": null
+  },
+  {
+   "num": 10,
+   "source": "text_layer",
+   "chars": 799,
+   "ocr_conf": null
+  },
+  {
+   "num": 11,
+   "source": "text_layer",
+   "chars": 892,
+   "ocr_conf": null
+  },
+  {
+   "num": 12,
+   "source": "text_layer",
+   "chars": 886,
+   "ocr_conf": null
+  },
+  {
+   "num": 13,
+   "source": "text_layer",
+   "chars": 855,
+   "ocr_conf": null
+  },
+  {
+   "num": 14,
+   "source": "text_layer",
+   "chars": 822,
+   "ocr_conf": null
+  },
+  {
+   "num": 15,
+   "source": "text_layer",
+   "chars": 875,
+   "ocr_conf": null
+  },
+  {
+   "num": 16,
+   "source": "text_layer",
+   "chars": 923,
+   "ocr_conf": null
+  },
+  {
+   "num": 17,
+   "source": "text_layer",
+   "chars": 785,
+   "ocr_conf": null
+  },
+  {
+   "num": 18,
+   "source": "text_layer",
+   "chars": 1258,
+   "ocr_conf": null
+  },
+  {
+   "num": 19,
+   "source": "text_layer",
+   "chars": 1576,
+   "ocr_conf": null
+  },
+  {
+   "num": 20,
+   "source": "text_layer",
+   "chars": 1669,
+   "ocr_conf": null
+  },
+  {
+   "num": 21,
+   "source": "text_layer",
+   "chars": 1629,
+   "ocr_conf": null
+  },
+  {
+   "num": 22,
+   "source": "text_layer",
+   "chars": 1715,
+   "ocr_conf": null
+  },
+  {
+   "num": 23,
+   "source": "text_layer",
+   "chars": 1686,
+   "ocr_conf": null
+  },
+  {
+   "num": 24,
+   "source": "text_layer",
+   "chars": 1680,
+   "ocr_conf": null
+  },
+  {
+   "num": 25,
+   "source": "text_layer",
+   "chars": 1159,
+   "ocr_conf": null
+  },
+  {
+   "num": 26,
+   "source": "text_layer",
+   "chars": 749,
+   "ocr_conf": null
+  },
+  {
+   "num": 27,
+   "source": "text_layer",
+   "chars": 936,
+   "ocr_conf": null
+  },
+  {
+   "num": 28,
+   "source": "text_layer",
+   "chars": 897,
+   "ocr_conf": null
+  },
+  {
+   "num": 29,
+   "source": "text_layer",
+   "chars": 849,
+   "ocr_conf": null
+  },
+  {
+   "num": 30,
+   "source": "text_layer",
+   "chars": 1345,
+   "ocr_conf": null
+  },
+  {
+   "num": 31,
+   "source": "text_layer",
+   "chars": 1683,
+   "ocr_conf": null
+  },
+  {
+   "num": 32,
+   "source": "text_layer",
+   "chars": 1571,
+   "ocr_conf": null
+  },
+  {
+   "num": 33,
+   "source": "text_layer",
+   "chars": 1238,
+   "ocr_conf": null
+  },
+  {
+   "num": 34,
+   "source": "text_layer",
+   "chars": 868,
+   "ocr_conf": null
+  },
+  {
+   "num": 35,
+   "source": "text_layer",
+   "chars": 943,
+   "ocr_conf": null
+  },
+  {
+   "num": 36,
+   "source": "text_layer",
+   "chars": 899,
+   "ocr_conf": null
+  },
+  {
+   "num": 37,
+   "source": "text_layer",
+   "chars": 929,
+   "ocr_conf": null
+  },
+  {
+   "num": 38,
+   "source": "text_layer",
+   "chars": 241,
+   "ocr_conf": null
+  }
+ ]
+}

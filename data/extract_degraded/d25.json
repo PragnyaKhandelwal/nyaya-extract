@@ -1,0 +1,183 @@
+{
+ "doc_id": "d25",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.89,
+  "method": "court heading phrase (OCR page, mean word conf 81.5)",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "writ_petition_civil",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.89,
+   "method": "court heading phrase (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "W.P.(C) 17199/2026",
+   "confidence": 0.48,
+   "method": "case-number pattern in body (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": "r management of on-board W.P.(C) 17199/2026 Page la"
+   },
+   "alternatives": [
+    {
+     "value": "W.P.(C) 17139/2026",
+     "page": 2,
+     "note": "body"
+    }
+   ],
+   "note": "two candidates scored within 0.12: W.P.(C) 17199/2026 vs W.P.(C) 17139/2026"
+  },
+  "petitioner": {
+   "value": "Kumar. Mr. Abhinav Kumar, Mr. Shivam Pahal",
+   "confidence": 0.57,
+   "method": "position relative to VERSUS (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": "Kumar. Mr. Abhinav Kumar, Mr. Shivam Pahal"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "INDIAN RAILWAY CATERING AND TOURISM",
+   "confidence": 0.57,
+   "method": "position relative to VERSUS (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": "INDIAN RAILWAY CATERING AND TOURISM"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-10",
+   "confidence": 0.87,
+   "method": "decision date (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": "Date of decision: December 10, 2026"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Saurabh Banerjee"
+   ],
+   "confidence": 0.83,
+   "method": "CORAM block (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "dismissed",
+   "confidence": 0.89,
+   "method": "operative paragraph (OCR page, mean word conf 85.0)",
+   "evidence": {
+    "page": 8,
+    "quote": "Accordingly, the present petition along with the pending application(s), is dismissed in limine"
+   },
+   "alternatives": [
+    {
+     "value": "allowed",
+     "page": 6,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": "dismissed in limine"
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header (OCR page, mean word conf 81.5)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "case_number: two candidates scored within 0.12: W.P.(C) 17199/2026 vs W.P.(C) 17139/2026",
+  "outcome: dismissed in limine",
+  "8 page(s) had no text layer and were OCR'd"
+ ],
+ "document": {
+  "pages": 8,
+  "text_layer_pages": 0,
+  "ocr_pages": 8,
+  "empty_pages": 0,
+  "mean_ocr_conf": 87.6,
+  "chars": 13201
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "ocr",
+   "chars": 1260,
+   "ocr_conf": 81.5
+  },
+  {
+   "num": 2,
+   "source": "ocr",
+   "chars": 1746,
+   "ocr_conf": 92.6
+  },
+  {
+   "num": 3,
+   "source": "ocr",
+   "chars": 1847,
+   "ocr_conf": 87.5
+  },
+  {
+   "num": 4,
+   "source": "ocr",
+   "chars": 1875,
+   "ocr_conf": 84.7
+  },
+  {
+   "num": 5,
+   "source": "ocr",
+   "chars": 1899,
+   "ocr_conf": 87.6
+  },
+  {
+   "num": 6,
+   "source": "ocr",
+   "chars": 1851,
+   "ocr_conf": 90.7
+  },
+  {
+   "num": 7,
+   "source": "ocr",
+   "chars": 1858,
+   "ocr_conf": 91.5
+  },
+  {
+   "num": 8,
+   "source": "ocr",
+   "chars": 865,
+   "ocr_conf": 85.0
+  }
+ ]
+}

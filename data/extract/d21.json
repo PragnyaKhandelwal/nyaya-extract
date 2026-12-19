@@ -1,0 +1,174 @@
+{
+ "doc_id": "d21",
+ "court": {
+  "value": "delhi_high_court",
+  "confidence": 0.97,
+  "method": "court heading phrase",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE HIGH COURT OF DELHI"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "High Court of Delhi",
+ "case_type": "criminal_misc_case",
+ "fields": {
+  "court": {
+   "value": "delhi_high_court",
+   "confidence": 0.97,
+   "method": "court heading phrase",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE HIGH COURT OF DELHI"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "CRL.M.C. 1752/2026",
+   "confidence": 0.88,
+   "method": "case-number pattern in title block",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner CRL.M.C. 1752/2026 & CRL.M"
+   },
+   "alternatives": [
+    {
+     "value": "M.A. 7148/2026",
+     "page": 1,
+     "note": "title block"
+    }
+   ],
+   "note": "two candidates scored within 0.12: CRL.M.C. 1752/2026 vs M.A. 7148/2026"
+  },
+  "petitioner": {
+   "value": "RISHI DEV @ SANTOSH",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Petitioner"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "THE STATE GOVT. OF NCT OF DELHI",
+   "confidence": 0.9,
+   "method": "role marker on page 1",
+   "evidence": {
+    "page": 1,
+    "quote": "Respondents"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-12-15",
+   "confidence": 0.95,
+   "method": "decision date",
+   "evidence": {
+    "page": 1,
+    "quote": "Date of Decision: 15.12.2026"
+   },
+   "alternatives": [
+    {
+     "value": "2025-11-01",
+     "page": 1,
+     "note": "date of a judgment/order referred to in the body"
+    },
+    {
+     "value": "2026-02-13",
+     "page": 2,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Sachin Datta"
+   ],
+   "confidence": 0.9,
+   "method": "CORAM block",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "disposed",
+   "confidence": 0.95,
+   "method": "operative paragraph",
+   "evidence": {
+    "page": 6,
+    "quote": "The present petition stands disposed of in the above terms"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no citation in the document header",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "case_number: two candidates scored within 0.12: CRL.M.C. 1752/2026 vs M.A. 7148/2026"
+ ],
+ "document": {
+  "pages": 6,
+  "text_layer_pages": 6,
+  "ocr_pages": 0,
+  "empty_pages": 0,
+  "mean_ocr_conf": null,
+  "chars": 10740
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "text_layer",
+   "chars": 1457,
+   "ocr_conf": null
+  },
+  {
+   "num": 2,
+   "source": "text_layer",
+   "chars": 1858,
+   "ocr_conf": null
+  },
+  {
+   "num": 3,
+   "source": "text_layer",
+   "chars": 2497,
+   "ocr_conf": null
+  },
+  {
+   "num": 4,
+   "source": "text_layer",
+   "chars": 2232,
+   "ocr_conf": null
+  },
+  {
+   "num": 5,
+   "source": "text_layer",
+   "chars": 2034,
+   "ocr_conf": null
+  },
+  {
+   "num": 6,
+   "source": "text_layer",
+   "chars": 662,
+   "ocr_conf": null
+  }
+ ]
+}

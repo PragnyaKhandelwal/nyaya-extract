@@ -1,0 +1,316 @@
+{
+ "doc_id": "d01",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.94,
+  "method": "court heading phrase (OCR page, mean word conf 92.7)",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "civil_appeal",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.94,
+   "method": "court heading phrase (OCR page, mean word conf 92.7)",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "Civil Appeal 13542/2026",
+   "confidence": 0.97,
+   "method": "case-number pattern in title block (OCR page, mean word conf 92.7)",
+   "evidence": {
+    "page": 1,
+    "quote": "L APPELLATE JURISDICTION CIVIL APPEAL NO. 13542 OF 2026 (Arisin"
+   },
+   "alternatives": [
+    {
+     "value": "SLP 21292/2026",
+     "page": 1,
+     "note": "title block"
+    },
+    {
+     "value": "Civil Appeal 13543/2026",
+     "page": 1,
+     "note": "body"
+    },
+    {
+     "value": "SLP 21441/2026",
+     "page": 1,
+     "note": "body"
+    },
+    {
+     "value": "SLP 21292/2026",
+     "page": 1,
+     "note": "body"
+    }
+   ],
+   "note": null
+  },
+  "petitioner": {
+   "value": "SUNIL KUMAR (TOTALLY DISABLE REP. BY WIFE)",
+   "confidence": 0.87,
+   "method": "role marker on page 1 (OCR page, mean word conf 92.7)",
+   "evidence": {
+    "page": 1,
+    "quote": "DISABLE REP. BY WIFE) ... APPELLANT"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "mee IFFCO TOKIO GENERAL INSURANCE COMPANY LTD",
+   "confidence": 0.87,
+   "method": "role marker on page 1 (OCR page, mean word conf 92.7)",
+   "evidence": {
+    "page": 1,
+    "quote": "INSURANCE COMPANY LTD. ...RESPONDENT"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": "2026-10-15",
+   "confidence": 0.76,
+   "method": "signature date (OCR page, mean word conf 84.9)",
+   "evidence": {
+    "page": 27,
+    "quote": "October 15, 2026"
+   },
+   "alternatives": [
+    {
+     "value": "2026-01-06",
+     "page": 1,
+     "note": "date of a judgment/order referred to in the body"
+    },
+    {
+     "value": "2021-02-15",
+     "page": 2,
+     "note": "date of a judgment/order referred to in the body"
+    }
+   ],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "S.V.N. Bhatt",
+    "N.V. Anjaria"
+   ],
+   "confidence": 0.86,
+   "method": "signature brackets (OCR page, mean word conf 95.3)",
+   "evidence": {
+    "page": 23,
+    "quote": "signature block: S.V.N. Bhatt, N.V. Anjaria"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.89,
+   "method": "operative paragraph (OCR page, mean word conf 84.9)",
+   "evidence": {
+    "page": 27,
+    "quote": "Both the appeals accordingly succeed and are allowed October 15, 2026 Civil Appeal @ SLP (C) No"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "citation": {
+   "value": "2026 INSC 1145",
+   "confidence": 0.92,
+   "method": "neutral citation on page 1 (OCR page, mean word conf 92.7)",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 INSC 1145"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "27 page(s) had no text layer and were OCR'd"
+ ],
+ "document": {
+  "pages": 27,
+  "text_layer_pages": 0,
+  "ocr_pages": 27,
+  "empty_pages": 0,
+  "mean_ocr_conf": 93.4,
+  "chars": 28264
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "ocr",
+   "chars": 764,
+   "ocr_conf": 92.7
+  },
+  {
+   "num": 2,
+   "source": "ocr",
+   "chars": 1082,
+   "ocr_conf": 93.5
+  },
+  {
+   "num": 3,
+   "source": "ocr",
+   "chars": 1173,
+   "ocr_conf": 94.7
+  },
+  {
+   "num": 4,
+   "source": "ocr",
+   "chars": 1086,
+   "ocr_conf": 94.8
+  },
+  {
+   "num": 5,
+   "source": "ocr",
+   "chars": 1176,
+   "ocr_conf": 94.7
+  },
+  {
+   "num": 6,
+   "source": "ocr",
+   "chars": 953,
+   "ocr_conf": 92.9
+  },
+  {
+   "num": 7,
+   "source": "ocr",
+   "chars": 1062,
+   "ocr_conf": 92.6
+  },
+  {
+   "num": 8,
+   "source": "ocr",
+   "chars": 1175,
+   "ocr_conf": 93.7
+  },
+  {
+   "num": 9,
+   "source": "ocr",
+   "chars": 919,
+   "ocr_conf": 92.6
+  },
+  {
+   "num": 10,
+   "source": "ocr",
+   "chars": 1044,
+   "ocr_conf": 93.5
+  },
+  {
+   "num": 11,
+   "source": "ocr",
+   "chars": 1110,
+   "ocr_conf": 94.6
+  },
+  {
+   "num": 12,
+   "source": "ocr",
+   "chars": 1128,
+   "ocr_conf": 95.5
+  },
+  {
+   "num": 13,
+   "source": "ocr",
+   "chars": 1301,
+   "ocr_conf": 94.4
+  },
+  {
+   "num": 14,
+   "source": "ocr",
+   "chars": 1495,
+   "ocr_conf": 94.6
+  },
+  {
+   "num": 15,
+   "source": "ocr",
+   "chars": 1263,
+   "ocr_conf": 95.0
+  },
+  {
+   "num": 16,
+   "source": "ocr",
+   "chars": 1213,
+   "ocr_conf": 95.0
+  },
+  {
+   "num": 17,
+   "source": "ocr",
+   "chars": 1119,
+   "ocr_conf": 92.9
+  },
+  {
+   "num": 18,
+   "source": "ocr",
+   "chars": 1121,
+   "ocr_conf": 93.6
+  },
+  {
+   "num": 19,
+   "source": "ocr",
+   "chars": 725,
+   "ocr_conf": 91.5
+  },
+  {
+   "num": 20,
+   "source": "ocr",
+   "chars": 904,
+   "ocr_conf": 93.7
+  },
+  {
+   "num": 21,
+   "source": "ocr",
+   "chars": 1167,
+   "ocr_conf": 93.2
+  },
+  {
+   "num": 22,
+   "source": "ocr",
+   "chars": 1184,
+   "ocr_conf": 93.9
+  },
+  {
+   "num": 23,
+   "source": "ocr",
+   "chars": 1130,
+   "ocr_conf": 95.3
+  },
+  {
+   "num": 24,
+   "source": "ocr",
+   "chars": 664,
+   "ocr_conf": 90.5
+  },
+  {
+   "num": 25,
+   "source": "ocr",
+   "chars": 847,
+   "ocr_conf": 93.4
+  },
+  {
+   "num": 26,
+   "source": "ocr",
+   "chars": 1021,
+   "ocr_conf": 94.6
+  },
+  {
+   "num": 27,
+   "source": "ocr",
+   "chars": 438,
+   "ocr_conf": 84.9
+  }
+ ]
+}

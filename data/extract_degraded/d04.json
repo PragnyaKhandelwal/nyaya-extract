@@ -1,0 +1,153 @@
+{
+ "doc_id": "d04",
+ "court": {
+  "value": "supreme_court",
+  "confidence": 0.93,
+  "method": "court heading phrase (OCR page, mean word conf 90.0)",
+  "evidence": {
+   "page": 1,
+   "quote": "IN THE SUPREME COURT OF INDIA"
+  },
+  "alternatives": [],
+  "note": null
+ },
+ "court_label": "Supreme Court of India",
+ "case_type": "slp",
+ "fields": {
+  "court": {
+   "value": "supreme_court",
+   "confidence": 0.93,
+   "method": "court heading phrase (OCR page, mean word conf 90.0)",
+   "evidence": {
+    "page": 1,
+    "quote": "IN THE SUPREME COURT OF INDIA"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "case_number": {
+   "value": "SLP 15605/2026",
+   "confidence": 0.68,
+   "method": "case-number pattern in title block (OCR page, mean word conf 90.0)",
+   "evidence": {
+    "page": 1,
+    "quote": "OF 2026 [ARISING OUT OF SLP (CIVIL) NO. 15605 OF 2026] VIJAY"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "petitioner": {
+   "value": "VIJAY GHANSHYAM GADIYA",
+   "confidence": 0.86,
+   "method": "role marker on page 1 (OCR page, mean word conf 90.0)",
+   "evidence": {
+    "page": 1,
+    "quote": "VIJAY GHANSHYAM GADIYA ... APPELLANT"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "respondent": {
+   "value": "UNION OF INDIA",
+   "confidence": 0.86,
+   "method": "role marker on page 1 (OCR page, mean word conf 90.0)",
+   "evidence": {
+    "page": 1,
+    "quote": "UNION OF INDIA & ANR. .. RESPONDENTS"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "judgment_date": {
+   "value": null,
+   "confidence": 0.0,
+   "method": "no date found (OCR page, mean word conf 90.0)",
+   "evidence": {
+    "page": 1,
+    "quote": ""
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "bench": {
+   "value": [
+    "Dipankar Datta",
+    "Sheel Nagu"
+   ],
+   "confidence": 0.86,
+   "method": "signature brackets (OCR page, mean word conf 94.3)",
+   "evidence": {
+    "page": 2,
+    "quote": "signature block: Dipankar Datta, Sheel Nagu"
+   },
+   "alternatives": [],
+   "note": null
+  },
+  "outcome": {
+   "value": "allowed",
+   "confidence": 0.93,
+   "method": "operative paragraph (OCR page, mean word conf 94.5)",
+   "evidence": {
+    "page": 3,
+    "quote": "The civil appeal stands allowed"
+   },
+   "alternatives": [
+    {
+     "value": "disposed",
+     "page": 4,
+     "note": "weaker candidate sentence"
+    }
+   ],
+   "note": null
+  },
+  "citation": {
+   "value": "2026 INSC 947",
+   "confidence": 0.91,
+   "method": "neutral citation on page 1 (OCR page, mean word conf 90.0)",
+   "evidence": {
+    "page": 1,
+    "quote": "2026 INSC 947"
+   },
+   "alternatives": [],
+   "note": null
+  }
+ },
+ "flags": [
+  "judgment_date: empty",
+  "4 page(s) had no text layer and were OCR'd"
+ ],
+ "document": {
+  "pages": 4,
+  "text_layer_pages": 0,
+  "ocr_pages": 4,
+  "empty_pages": 0,
+  "mean_ocr_conf": 90.6,
+  "chars": 4925
+ },
+ "pages": [
+  {
+   "num": 1,
+   "source": "ocr",
+   "chars": 841,
+   "ocr_conf": 90.0
+  },
+  {
+   "num": 2,
+   "source": "ocr",
+   "chars": 2190,
+   "ocr_conf": 94.3
+  },
+  {
+   "num": 3,
+   "source": "ocr",
+   "chars": 1497,
+   "ocr_conf": 94.5
+  },
+  {
+   "num": 4,
+   "source": "ocr",
+   "chars": 397,
+   "ocr_conf": 83.7
+  }
+ ]
+}
